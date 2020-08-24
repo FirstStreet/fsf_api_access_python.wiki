@@ -3,8 +3,8 @@
 1. Go to the Python page (https://www.python.org/downloads/) and download then install Python version 3. **Make sure that the checkbox is checked for Python to be added to the PATH**
 
     A more detailed and in-depth guide on how to install Python can be found [here](https://realpython.com/installing-python/)
-    
-2. [Optional] Open a new `powershell console` / `bash terminal`and create and activate a new virtual environment in the project directory:
+
+2. **[Optional]** Open a new `powershell console`, then create and activate a new virtual environment in the project directory:
     ```sh
     python -m venv /path/to/new/virtual/environment
    
@@ -28,7 +28,7 @@
     
     ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.5.1.png)
     
-7. The project is now setup and can be ran through one of the two methods below. See `Products` for additional details on how to extract flood data products from the API.
+7. The project is now setup and can be ran through one of the two methods. See `Products` for additional details on the flood data products provided by the First Street Foundation API.
     ```sh
     Example File Structure:
     
