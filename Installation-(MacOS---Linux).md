@@ -28,7 +28,7 @@
     
     ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.5.1.png)
     
-7. The project is now setup and can be ran through one of the two methods below. See the `Products` page for additional details on how to extract flood data products from the API.
+7. The project is now setup and can be ran through one of the two methods. See the `Products` tab for additional details on how to extract flood data products provided by the First Street Foundation API.
     ```sh
     Example Final File Structure:
     
