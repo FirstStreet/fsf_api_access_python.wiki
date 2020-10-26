@@ -24,7 +24,14 @@ Returns an array of `Location Detail` product for the given ID and location_type
 
 ## Example (Command Line):
 ```bash
-python -m firststreet -p location.get_detail
+# Call location.get_detail on a list with 3 property FSIDs
+python -m firststreet -p location.get_detail -i 511447411;511447412;511447413 -l property
+
+# Call location.get_detail on a list with 1 state FSID
+python -m firststreet -p location.get_detail -i 19 -l state
+
+# Call location.get_detail on a file of SearchItems
+python -m firststreet -p location.get_detail -f sample.txt -l property
 ```
 
 ## Example (Python File):
