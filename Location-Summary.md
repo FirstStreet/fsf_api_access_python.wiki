@@ -15,7 +15,7 @@ Returns an array of `LocationSummary` product for the given IDs and location_typ
 
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve location details for.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve location summary for.
 * **location_type:** `string`, one of `{property, neighborhood, city, zcta, tract, county, cd, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
@@ -39,14 +39,14 @@ python -m firststreet -p location.get_summary -f sample.txt -l property
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call location.get_detail on a list with 3 property FSIDs
-location_detail = fs.location.get_summary([511447411, 511447412, 511447413], "property")
+# Call location.get_summary on a list with 3 property FSIDs
+location_summary = fs.location.get_summary([511447411, 511447412, 511447413], "property")
 
-# Call location.get_detail on a list with 1 state FSID
-location_detail = fs.location.get_summary([19], "state")
+# Call location.get_summary on a list with 1 state FSID
+location_summary = fs.location.get_summary([19], "state")
 
-# Call location.get_detail on a file of SearchItems
-location_detail = fs.location.get_summary("sample.txt", "property", csv=True)
+# Call location.get_summary on a file of SearchItems
+location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
 ```
 
 ## Location Summary Objects
