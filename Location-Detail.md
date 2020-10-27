@@ -4,7 +4,7 @@
 location.get_detail(
     search_items, 
     location_type, 
-    csv=False`, 
+    csv=False, 
     output_dir='cwd', 
     extra_param=None`
 )
@@ -70,3 +70,4 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | fema | dict | The property's FEMA zone(s) as a [FemaSummary] including the zone ID and name. |  |
 | distance | integer | The rounded distance in meters between the given lat/lng to the centroid of the property. Returns 0 if lookup was by FSID. | 0 |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the property. | See [Geometry] |
+
