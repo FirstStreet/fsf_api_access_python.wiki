@@ -10,8 +10,8 @@
     * [**Search Items**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Search-Items)
 
     ### **Location**
-    * [Location Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Detail)
-    * [Location Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Summary)
+    * [Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Detail)
+    * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Summary)
 
     ### **Probability**    
     * [Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Depth)
