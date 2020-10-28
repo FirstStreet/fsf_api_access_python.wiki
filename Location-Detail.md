@@ -54,6 +54,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int| First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | streetNumber | string | The property's street address number. | 123 |
 | route | string | The property's route or complete street address name. | Water St |
 | city | dict | The property's city as a dictionary object including the city FSID and name. | {'fsid': 5156000, 'name': 'Newport News'} |
