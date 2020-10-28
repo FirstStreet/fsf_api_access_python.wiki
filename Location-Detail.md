@@ -5,12 +5,11 @@ location.get_detail(
     search_items, 
     location_type, 
     csv=False, 
-    output_dir='cwd', 
-    extra_param=None`
+    output_dir='cwd'
 )
 ```
 
-Returns an array of `LocationDetail` product for the given ID and location_type. Optionally creates a csv file. Arguments provided to `extra_param` will be appended to the end of the endpoint call.
+Returns an array of `LocationDetail` product for the given IDs and location_type. Optionally creates a csv file.
 
 (More information on the Location product can be found on the [Location Detail Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/location-detail))
 
@@ -20,7 +19,6 @@ Returns an array of `LocationDetail` product for the given ID and location_type.
 * **location_type:** `string`, one of `{property, neighborhood, city, zcta, tract, county, cd, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
-* **extra_param:** `string`, extra parameters to be sent with the request.
 
 ## Example (Command Line):
 ```bash
