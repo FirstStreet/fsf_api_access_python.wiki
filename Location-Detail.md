@@ -5,7 +5,7 @@ location.get_detail(
     search_items, 
     location_type, 
     csv=False, 
-    output_dir='cwd'
+    output_dir='/output'
 )
 ```
 
