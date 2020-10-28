@@ -47,6 +47,7 @@ probability_count = fs.probability.get_count("sample.txt", "state", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | count | Array Dict | The total count of properties with flood risk within the location broken down by depth threshold, return period and year. The low, mid, high count is returned as an array of dict within the associated threshold, return period and year. Available depth bins returned as an array of dict begin at 0-5cm of flooding (displayed as "0") and are provided in 5 cm increments up to 120-125cm of flooding (displayed as "120"). Everything with greater than 125cm of flooding is bulked together at 125. Depth bins are broken down by the following return periods as an array of dict - 500, 250, 100, 20, 5, and 2 years. The years available within the an array of dict model are 2020 and 2050. | See below |
 
 ### Count
