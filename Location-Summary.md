@@ -50,7 +50,7 @@ location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
 ```
 
 ## Location Summary Objects
-### Location Summary (Property)
+### Location Summary (Property Location Type)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
@@ -60,7 +60,7 @@ location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
 | environmentalRisk | int | Denotes what environmental risks impact the location represented in a numeric value.  1 = precipitation 2 = precipitation and sea level rise 3 = precipitation, sea level rise and hurricane storm surge  Coastal areas on the East Coast and Hawaii will return 3, other coastal areas will return 2 and all other locations will return 1. | 1 |
 | adaptation | int | The total count of mapped adaptation projects where the area served for the project overlaps any area of the location. | 2 |
 
-### Location Summary (Excluding Property)
+### Location Summary (Excluding Property Location Type)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
