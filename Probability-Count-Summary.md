@@ -63,12 +63,12 @@ probability_count_summary = fs.probability.get_count_summary("sample.txt", csv=T
 ### Count Data
 | Key | Type | Description | Example |
 |-|-|-|-|
-| year | int | The year (2020 or 2050) the count is calculated for. | 2020 |
-| data | Array of Dict | A collection of Count Threshold Data | See below |
+| year | int | The year (2020 or 2050) the probability was calculated for. | 2020 |
+| data | Array of Dict | A collection of Probability Count Data | See below |
 
-### Count Threshold Data
+### Probability Count Data
 | Key | Type | Description | Example |
 |-|-|-|-|
-| low | int | The count of properties within the specified depth based on the low scenario of the RCP 4.5 emissions curve. | 1099 |
-| mid | int | The count of properties within the specified depth based on the mid scenario of the RCP 4.5 emissions curve. | 1287 |
-| high | int | The count of properties within the specified depth based on the high scenario of the RCP 4.5 emissions curve. | 1436 |
+| low | int | The total count of properties that exist in that return period and depth bin, based on the low scenario of the RCP 4.5 emissions curve. | 125 |
+| mid | int | The total count of properties that exist in that return period and depth bin, based on the mid scenario of the RCP 4.5 emissions curve. | 150 |
+| high | int | The total count of properties that exist in that return period and depth bin, based on the high scenario of the RCP 4.5 emissions curve. | 175 |
