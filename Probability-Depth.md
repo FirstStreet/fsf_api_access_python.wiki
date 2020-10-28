@@ -4,7 +4,7 @@
 probability.get_depth(
     search_items, 
     csv=False, 
-    output_dir='cwd'
+    output_dir='/output'
 )
 ```
 
