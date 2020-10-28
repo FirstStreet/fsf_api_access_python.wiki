@@ -19,10 +19,10 @@ Returns an array of `ProbabilityCountSummary` product for the given **property**
 ## Example (Command Line):
 ```bash
 # Call probability.get_count_summary on a list with 2 FSIDs
-python -m firststreet -p probability.get_chance -i 190836953;392804911
+python -m firststreet -p probability.get_count_summary -i 190836953;392804911
 
 # Call probability.get_count_summary on a file of SearchItems
-python -m firststreet -p probability.get_chance -f sample.txt
+python -m firststreet -p probability.get_count_summary -f sample.txt
 ```
 
 ## Example (Python File):
