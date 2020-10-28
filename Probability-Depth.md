@@ -10,7 +10,7 @@ probability.get_depth(
 
 Returns an array of `ProbabilityDepth` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
-(More information on the Probability product can be found on the [Probability Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-depth))
+(More information on the Probability depth product can be found on the [Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-depth))
 
 
 ## Arguments:
@@ -20,7 +20,7 @@ Returns an array of `ProbabilityDepth` product for the given **property** IDs. O
 
 ## Example (Command Line):
 ```bash
-# Call probability.get_depth on a list with 3 FSIDs
+# Call probability.get_depth on a list with 2 FSIDs
 python -m firststreet -p probability.get_depth -i 190836953;193139123
 
 # Call probability.get_depth on a file of SearchItems
@@ -34,7 +34,7 @@ python -m firststreet -p probability.get_depth -f sample.txt
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call probability.get_depth on a list with 3 property FSIDs
+# Call probability.get_depth on a list with 2 property FSIDs
 probability_depth = fs.probability.get_depth([190836953, 193139123])
 
 # Call probability.get_depth on a file of SearchItems
