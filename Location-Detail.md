@@ -60,7 +60,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | city | dict | The property's city as a dictionary object including the city FSID and name. | {'fsid': 5156000, 'name': 'Newport News'} |
 | zipCode | string | The property's USPS zip code. | 11201 |
 | zcta | dict | The property's ZIP code tabulation area (ZCTA) provided by the Census Bureau as a dictionary object including the zcta FSID and name. | {'fsid': 23608, 'name': '23608'} |
-| neighborhood | Array[Dict] | The neighborhood(s) the property is associated with as an array of dictionary object information including each associated neighborhood's name and FSID. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | [{'fsid': 24829, 'name': 'North Newport News'}, {'fsid': 192828, 'name': 'Lees Mill'}, {'fsid': 192880, 'name': 'Warwick Landing'}, {'fsid': 585151, 'name': 'Merrie Oaks'}] |
+| neighborhood | Array[dict] | The neighborhood(s) the property is associated with as an array of dictionary object information including each associated neighborhood's name and FSID. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | [{'fsid': 24829, 'name': 'North Newport News'}, {'fsid': 192828, 'name': 'Lees Mill'}, {'fsid': 192880, 'name': 'Warwick Landing'}, {'fsid': 585151, 'name': 'Merrie Oaks'}] |
 | tract | dict | The property's census tract provided by the Census Bureau as a dictionary object including the tract FSID and name. | {'fsid': 51700032223, 'name': None} |
 | county | dict | The property's county as a dictionary object including the county FSID and name. | {'fsid': 51700, 'name': 'Newport News city'} |
 | cd | dict | The property's congressional district as a dictionary object including the congressional district FSID and name. | {'fsid': 5103, 'name': 'Virginia Congressional District 3'} |
@@ -75,10 +75,10 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 93099 |
-| city | Array[Dict] | The neighborhood's city as a dictionary object including the city FSID and name. | [{'fsid': 3907454, 'name': 'Boardman'}] |
+| city | Array[dict] | The neighborhood's city as a dictionary object including the city FSID and name. | [{'fsid': 3907454, 'name': 'Boardman'}] |
 | name | string | The neighborhood's name. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | 'Golf Land Estates' |
 | subtype | string | The neighborhood's subtype code. | N |
-| county | Array[Dict] | The neighborhood's county as a dictionary object including the county FSID and name. | [{'fsid': 39099, 'name': 'Mahoning County'}] |
+| county | Array[dict] | The neighborhood's county as a dictionary object including the county FSID and name. | [{'fsid': 39099, 'name': 'Mahoning County'}] |
 | state | dict | The neighborhood's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the neighborhood. | See [Geometry] |
 
@@ -88,8 +88,8 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3923618 |
 | name | string | The city name. | Brooklyn |
 | lsad | int | The legal/statistical area description (LSAD) as provided by the census which describes the particular typology for each geographic entity; that is, whether the entity is a borough, city, town, or township, among others. | 25 |
-| zcta | Array[Dict] | The city's ZIP code tabulation area (ZCTA) provided by the Census Bureau as an array of dictionary object including the zcta FSID and name. | [{'fsid': 44092, 'name': '44092'}, {'fsid': 44094, 'name': '44094'}, {'fsid': 44095, 'name': '44095'}] |
-| neighborhood | Array[Dict] | The neighborhood(s) the city is associated with as an array of dictionary object information including each associated neighborhood's name and FSID. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | [{'fsid': 24829, 'name': 'North Newport News'}, {'fsid': 192828, 'name': 'Lees Mill'}, {'fsid': 192880, 'name': 'Warwick Landing'}, {'fsid': 585151, 'name': 'Merrie Oaks'}] |
+| zcta | Array[dict] | The city's ZIP code tabulation area (ZCTA) provided by the Census Bureau as an array of dictionary object including the zcta FSID and name. | [{'fsid': 44092, 'name': '44092'}, {'fsid': 44094, 'name': '44094'}, {'fsid': 44095, 'name': '44095'}] |
+| neighborhood | Array[dict] | The neighborhood(s) the city is associated with as an array of dictionary object information including each associated neighborhood's name and FSID. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | [{'fsid': 24829, 'name': 'North Newport News'}, {'fsid': 192828, 'name': 'Lees Mill'}, {'fsid': 192880, 'name': 'Warwick Landing'}, {'fsid': 585151, 'name': 'Merrie Oaks'}] |
 | county | dict | The city's county as a dictionary object including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
 | state | dict | The city's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city. | See [Geometry] |
@@ -99,8 +99,8 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 44095 |
 | name | int | The zcta name. | 44095 |
-| county | Array[Dict] | The zcta's county as an array of dict including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
-| city | Array[Dict] | The city or cities the zcta is associated with as an array of dict information including each associated city's name and FSID. | [{'fsid': 3923618, 'name': 'Eastlake'}, {'fsid': 3941398, 'name': 'Lakeline'}, {'fsid': 3976834, 'name': 'Timberlake'}, {'fsid': 3985036, 'name': 'Wickliffe'}, {'fsid': 3985484, 'name': 'Willoughby'}, {'fsid': 3985638, 'name': 'Willowick'}] |
+| county | Array[dict] | The zcta's county as an array of dict including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
+| city | Array[dict] | The city or cities the zcta is associated with as an array of dict information including each associated city's name and FSID. | [{'fsid': 3923618, 'name': 'Eastlake'}, {'fsid': 3941398, 'name': 'Lakeline'}, {'fsid': 3976834, 'name': 'Timberlake'}, {'fsid': 3985036, 'name': 'Wickliffe'}, {'fsid': 3985484, 'name': 'Willoughby'}, {'fsid': 3985638, 'name': 'Willowick'}] |
 | state | dict | The city's state as a dict including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the zipcode. | See [Geometry] |
 
@@ -120,10 +120,10 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 31003 |
 | name | string | The county name. | Broome |
 | isCoastal | boolean | A boolean field indicating if the county is in a coastal area. | false |
-| city | Array[Dict] | The city or cities the county is associated with as an array of dictionary object information including each associated city's name and FSID. | [{'fsid': 3106890, 'name': 'Brunswick'}, {'fsid': 3109445, 'name': 'Clearwater'}, ...] |
-| zcta | Array[Dict] | The county's ZIP code tabulation area(s) (ZCTA) provided by the Census Bureau as a dictionary object including the zcta(s) FSID and name. | [{'fsid': 68636, 'name': '68636'}, {'fsid': 68720, 'name': '68720'}, ...] |
-| cd | Array[Dict] | The congressional district(s) the county is associated with as an array of dictionary object] information including each associated cd's name and FSID. | [{'fsid': 3103, 'name': 'Nebraska Congressional District 3'}] |
-| state | Dict | The county's state as a dictionary object including the state FSID and name. | {'fsid': 31, 'name': 'Nebraska'} |
+| city | Array[dict] | The city or cities the county is associated with as an array of dictionary object information including each associated city's name and FSID. | [{'fsid': 3106890, 'name': 'Brunswick'}, {'fsid': 3109445, 'name': 'Clearwater'}, ...] |
+| zcta | Array[dict] | The county's ZIP code tabulation area(s) (ZCTA) provided by the Census Bureau as a dictionary object including the zcta(s) FSID and name. | [{'fsid': 68636, 'name': '68636'}, {'fsid': 68720, 'name': '68720'}, ...] |
+| cd | Array[dict] | The congressional district(s) the county is associated with as an array of dictionary object] information including each associated cd's name and FSID. | [{'fsid': 3103, 'name': 'Nebraska Congressional District 3'}] |
+| state | dict | The county's state as a dictionary object including the state FSID and name. | {'fsid': 31, 'name': 'Nebraska'} |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the city. | see [Geometry] |
 
 ### LocationDetailCd Object
@@ -132,7 +132,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3904 |
 | district | string | The name associated with the congressional district. | Ohio Congressional District 4 |
 | congress | int | Denotes the session of congress from which the boundary was drawn. | 116 |
-| county | Array[Dict] | The county or counties the congressional district is associated with as an array of dictionary object information including each associated county's name and FSID. | [{'fsid': 39003, 'name': 'Allen County'}, {'fsid': 39011, 'name': 'Auglaize County'}, ...] |
+| county | Array[dict] | The county or counties the congressional district is associated with as an array of dictionary object information including each associated county's name and FSID. | [{'fsid': 39003, 'name': 'Allen County'}, {'fsid': 39011, 'name': 'Auglaize County'}, ...] |
 | state | dict | The congressional district's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the congressional district. | See [Geometry] |
 
