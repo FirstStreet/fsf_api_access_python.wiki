@@ -11,7 +11,7 @@ probability.get_count(
 
 Returns an array of `ProbabilityCount` product for the given IDs. Optionally creates a csv file. 
 
-(More information on the Probability Count can be found on the [Probability Count Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
+(More information on the Probability Count product can be found on the [Probability Count Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
 
 ## Arguments:
 * **search_items:** `list/file of SearchItems`, **property** parcels to retrieve probability count for.
