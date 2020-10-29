@@ -10,7 +10,7 @@ historic.get_event(
 
 Returns an array of `HistoricEvent` product for the given **event** IDs. Only **event** IDs are accepted. Optionally creates a csv file. 
 
-(More information on the Historic Event can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/historic-event))
+(More information on the Historic Event product can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/historic-event))
 
 ## Arguments:
 * **search_items:** `list/file of EventIds`, **events** to retrieve historic event information for.
