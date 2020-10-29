@@ -10,7 +10,7 @@ probability.get_depth(
 
 Returns an array of `ProbabilityDepth` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
-(More information on the Probability depth product can be found on the [Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-depth))
+(More information on the Probability Depth product can be found on the [Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-depth))
 
 
 ## Arguments:
