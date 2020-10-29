@@ -10,7 +10,7 @@ probability.get_cumulative(
 
 Returns an array of `ProbabilityCumulative` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
-(More information on the Probability Cumulative can be found on the [Probability Cumulative Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
+(More information on the Probability Cumulative product can be found on the [Probability Cumulative Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
 
 ## Arguments:
 * **search_items:** `list/file of SearchItems`, **property** parcels to retrieve probability cumulative for.
