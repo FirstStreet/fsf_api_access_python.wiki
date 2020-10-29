@@ -51,7 +51,7 @@ historic_event = fs.historic.get_event("sample.txt", csv=True)
 | year | int | The year of the event. | 2004 |
 | returnPeriod | int | The estimated recurrence interval of the event, or the inverse of the annual likelihood. For example a 1 in 500 annual likelihood event. | 100 |
 | type | string | Categorization of event type (hurricane, fluvial, nor'easter, or tropical storm). | hurricane |
-| properties | dict | Historic Event Properties object | See below |
+| properties | dict | Historic Event Properties | See below |
 | geometry | Geometry | A collection of nodes a [Geometry] that represents geographical information for area that was included within the historic model simulation. | See [Geometry] |
 
 ### Historic Event Properties
