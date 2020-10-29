@@ -46,13 +46,13 @@ probability_cumulative = fs.probability.get_cumulative("sample.txt", csv=True)
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
-| cumulative | Array of dict  | The risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and cumulative year. The low, mid, high likelihood is returned as an array of dictionary within the associated threshold and cumulative year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as an array of dictionary and are broken down by the following cumulative years within the array of dictionary - 2035, and 2050, where 2035=15 years and 2050=30 years. | See below |
+| cumulative | Array[dict]  | The risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and cumulative year. The low, mid, high likelihood is returned as an array of dictionary within the associated threshold and cumulative year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as an array of dictionary and are broken down by the following cumulative years within the array of dictionary - 2035, and 2050, where 2035=15 years and 2050=30 years. | See below |
 
 ### Cumulative Dictionary
 | Key | Type | Description | Example |
 |-|-|-|-|
 | year | int | The cumulative year (where 2020 = current annual risk, 2025 = risk over 5 years, 2030 = risk over 10 years, in 5 year increments up through 2050, where 2050 = risk over 30 years) the probability was calculated for. | 2035 |
-| data | Array of Dict | A collection of Cumulative Data | See below |
+| data | Array[dict] | A collection of Cumulative Data | See below |
 
 ### Cumulative Data
 | Key | Type | Description | Example |
