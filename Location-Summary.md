@@ -11,7 +11,7 @@ location.get_summary(
 
 Returns an array of `LocationSummary` product for the given IDs and location_type. Optionally creates a csv file
 
-(More information on the Location product can be found on the [Location Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/location-summary))
+(More information on the Location Summary product can be found on the [Location Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/location-summary))
 
 
 ## Arguments:
