@@ -47,19 +47,19 @@ probability_chance = fs.probability.get_chance("sample.txt", csv=True)
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
-| chance | Array of Dict | The risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and year of annual risk. The low, mid, high likelihood is returned as [DepthThresholdData] within the associated threshold and year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as [DepthChanceData] and are broken down by the following years within the [DepthChance] model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
+| chance | Array[dict] | The risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and year of annual risk. The low, mid, high likelihood is returned as [DepthThresholdData] within the associated threshold and year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as [DepthChanceData] and are broken down by the following years within the [DepthChance] model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
 
 ### Chance Dictionary
 | Key | Type | Description | Example |
 |-|-|-|-|
 | year | int | The year (2020, 2025, 2030, 2035, 2040, 2045, or 2050) the probability was calculated for. | 2020 |
-| data | Array of Dict | A collection of Depth Chance Data | See below |
+| data | Array[dict] | A collection of Depth Chance Data | See below |
 
 ### Depth Chance Data
 | Key | Type | Description | Example |
 |-|-|-|-|
 | threshold | string | The depth threshold in centimeters (0, 15cm, or 30cm) that the probability was calculated for. | 0 |
-| data | Array of Dict| Depth Threshold Data | See below |
+| data | Array[dict] | Depth Threshold Data | See below |
 
 ### Depth Threshold Data
 | Key | Type | Description | Example |
