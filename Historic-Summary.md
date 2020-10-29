@@ -47,7 +47,7 @@ historic_event = fs.historic.get_summary("sample.txt", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
-| event | Array of Dict | The information associated with the event(s) as an array of dict for event(s) where the area of the model simulation of the historic event overlaps any area of the location. This includes event ID (unique First Street ID assigned to all modeled historic events), type, name and flood impact to the location. Impact includes the depth of flooding (in centimeters) to the building footprint for property searches or the total count of affected properties broken down by depth bin for other location types. Available depth bins begin at 5-10cm of flooding (displayed as "5") and are provided in 5 cm increments up to 120-125cm of flooding (displayed as "120"). Everything with greater than 125cm of flooding is bulked together at 125. | See below |
+| event | Array[dict] | The information associated with the event(s) as an array of dictionary for event(s) where the area of the model simulation of the historic event overlaps any area of the location. This includes event ID (unique First Street ID assigned to all modeled historic events), type, name and flood impact to the location. Impact includes the depth of flooding (in centimeters) to the building footprint for property searches or the total count of affected properties broken down by depth bin for other location types. Available depth bins begin at 5-10cm of flooding (displayed as "5") and are provided in 5 cm increments up to 120-125cm of flooding (displayed as "120"). Everything with greater than 125cm of flooding is bulked together at 125. | See below |
 
 ### Historic Summary (Property Location Type)
 | Key | Type | Description | Example |
@@ -63,7 +63,7 @@ historic_event = fs.historic.get_summary("sample.txt", csv=True)
 | eventId | int | A unique First Street identifier assigned to each modeled historic event. | 123 |
 | name | string | The name of the modeled historic event if it exists (note: several were strong pluvial events). | Hurricane Katrina |
 | type | string | Categorization of event type (hurricane, fluvial, nor'easter, or tropical storm). | Hurricane |
-| data | Array of Dict | a collection of Historic Summary By Depth | See below |
+| data | Array[dict]| a collection of Historic Summary By Depth | See below |
 
 ### Historic Summary By Depth
 | Key | Type | Description | Example |
