@@ -47,19 +47,19 @@ probability_depth = fs.probability.get_depth("sample.txt", csv=True)
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
-| depth | Array of Dict | The flood depth (in centimeters) for flooding to the building footprint broken down by return period and year of annual risk. The low, mid, high depth is returned as an array of dict within the associated return period and year. Available return periods include 500, 250, 100, 50, 20, 10, 5, and 2 years, returned as an array of dict and are broken down by the following years within the array of dict model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
+| depth | Array[dict] | The flood depth (in centimeters) for flooding to the building footprint broken down by return period and year of annual risk. The low, mid, high depth is returned as an array of dict within the associated return period and year. Available return periods include 500, 250, 100, 50, 20, 10, 5, and 2 years, returned as an array of dict and are broken down by the following years within the array of dict model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
 
 ### Depth Dictionary
 | Key | Type | Description | Example |
 |-|-|-|-|
 | year | int | The year (2020, 2025, 2030, 2035, 2040, 2045, or 2050) the depth was calculated for. | 2020 |
-| data | Array of Dict | A collection of Probability Depth Data | See below |
+| data | Array[dict] | A collection of Probability Depth Data | See below |
 
 ### Probability Depth Data 
 | Key | Type | Description | Example |
 |-|-|-|-|
 | returnPeriod | int | The return period (500, 250, 100, 50, 20, 10, 5, or 2 years) that the depth was calculated for. | 500 |
-| data | Dict| Depth Return Period Data | See below |
+| data | dict | Depth Return Period Data | See below |
 
 ### Depth Return Period Data
 | Key | Type | Description | Example |
