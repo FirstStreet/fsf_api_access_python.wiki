@@ -23,10 +23,10 @@ This method returns an array of `FemaNfip` product for the given IDs and locatio
 
 ## Example (Command Line):
 ```bash
-# Call fema.get_nfipon a list with 2 state FSIDs
+# Call fema.get_nfip on a list with 2 state FSIDs
 python -m firststreet -p fema.get_nfip -i 19;31 -l state
 
-# Call fema.get_nfipon a file of SearchItems
+# Call fema.get_nfip on a file of SearchItems
 python -m firststreet -p fema.get_nfip -f sample.txt -l state
 ```
 
