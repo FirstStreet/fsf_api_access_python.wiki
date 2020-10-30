@@ -10,25 +10,25 @@
     * [**Search Items**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Search-Items)
 
     ### **Location**
-    * [Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Detail)
     * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Summary)
+    * [Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Detail)
 
     ### **Probability**    
     * [Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Depth)
     * [Chance](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Chance)
-    * [Count-Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Count-Summary)
     * [Cumulative](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Cumulative)
     * [Count](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Count)
+    * [Count-Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Count-Summary)
     
     ### **Historic**    
+    * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Summary)
     * [Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Event)
     * [Event By Location](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Event-By-Location)
-    * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Summary)
     
     ### **Adaptation**  
+    * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Summary)
     * [Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Detail)
     * [Details By Location](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Detail-By-Location)
-    * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Summary)
     
     ### **FEMA**  
     * [NFIP](https://github.com/FirstStreet/fsf_api_access_python/wiki/Fema-Nfip)
@@ -39,6 +39,7 @@
     ### **Tiles**  
     * [Probability Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Probability-Depth)
     * [Historic Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Historic-Event)
+
   * **Update**
     * [Updating the Library](https://github.com/FirstStreet/fsf_api_access_python/wiki/Updating-the-Library)
     * [Changelog](https://github.com/FirstStreet/fsf_api_access_python/wiki/Changelog)
