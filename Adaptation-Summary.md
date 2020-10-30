@@ -17,7 +17,7 @@ This method returns an array of `AdaptationSummary` product for the given IDs an
 
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve location summary for.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve adaptation summary for.
 * **location_type:** `string`, one of `{property, neighborhood, city, zcta, tract, county, cd, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
