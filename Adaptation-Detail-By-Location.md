@@ -9,7 +9,9 @@ adaptation.get_detail_by_location(
 )
 ```
 
-This method first runs the `AdaptationSummary` product for the given IDs to get all relevant adaptation ids in the given location IDs, then runs the `AdaptationDetail` product on the extracted adaptation details. Finally, it returns an array of array of `AdaptationSummary` and `AdaptationDetail` products for the given IDs. Optionally creates a csv file. 
+This method first runs the `AdaptationSummary` product for the given IDs to get all relevant adaptation ids in the given location IDs, then runs the `AdaptationDetail` product on the extracted adaptation details. 
+
+This method returns an array of array of `AdaptationSummary` and `AdaptationDetail` products for the given IDs. Optionally creates a csv file. 
 
 ## Arguments:
 * **search_items:** `list/file of AdaptationIds`, **adaptations** to retrieve adaptation detail information for.
