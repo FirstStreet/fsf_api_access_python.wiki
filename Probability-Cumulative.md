@@ -8,7 +8,9 @@ probability.get_cumulative(
 )
 ```
 
-Returns an array of `ProbabilityCumulative` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
+Delivers the risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and cumulative year.
+
+This method returns an array of `ProbabilityCumulative` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Probability Cumulative product can be found on the [Probability Cumulative Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
 
