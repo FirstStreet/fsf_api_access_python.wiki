@@ -9,7 +9,9 @@ fema.get_nfip(
 )
 ```
 
-Provides information on the number of policies, number of claims, amount of coverage, and amount paid on claims for buildings and contents as well as the increased cost of compliance for the location. This method returns an array of `FemaNfip` product for the given IDs and location_type. Optionally creates a csv file.
+Provides information on the number of policies, number of claims, amount of coverage, and amount paid on claims for buildings and contents as well as the increased cost of compliance for the location. 
+
+This method returns an array of `FemaNfip` product for the given IDs and location_type. Optionally creates a csv file.
 
 (More information on the FEMA NFIP product can be found on the [FEMA NFIP Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/fema-nfip))
 
