@@ -16,7 +16,7 @@ This method returns an array of `FemaNfip` product for the given IDs and locatio
 (More information on the FEMA NFIP product can be found on the [FEMA NFIP Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/fema-nfip))
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve nfip details for.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve NFIP details for.
 * **location_type:** `string`, one of `{zcta, tract, county, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
