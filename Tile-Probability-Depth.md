@@ -16,7 +16,7 @@ In addition to a zoom level and x,y coordinates based on the Mercator projection
 
 This method returns an array of `Probability Depth Tile` product for the given coordinates, and optionally creates an image file.
 
-(More information on the Environmental Precipitation product can be found on the [Environmental Precipitation Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/environmental-precipitation))
+(More information on the Tile Probability Depth product can be found on the [Tile Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-probability-depth))
 
 ## Arguments:
 * **coordinate:** `list of tuple of int [(z, x, y)]`, **county** ids to retrieve environmental precipitation for.
