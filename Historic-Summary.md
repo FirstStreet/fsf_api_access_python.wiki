@@ -9,7 +9,9 @@ historic.get_summary(
 )
 ```
 
-Returns an array of `HistoricSummary` product for the given IDs. Optionally creates a csv file. 
+Provides information for all events that impacted the location including event name, type or cause, date, and the level of impact - flood depth to the building footprint on the property, or count of properties for other location types.
+
+This method returns an array of `HistoricSummary` product for the given IDs. Optionally creates a csv file. 
 
 (More information on the Historic Summary product can be found on the [Historic Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/historic-summary))
 
