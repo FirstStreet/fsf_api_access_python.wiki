@@ -9,7 +9,9 @@ location.get_detail(
 )
 ```
 
-Returns an array of `LocationDetail` product for the given IDs and location_type. Optionally creates a csv file.
+The location detail API provides general metadata and relationships between a location.
+
+This method returns an array of `LocationDetail` product for the given IDs and location_type. Optionally creates a csv file.
 
 (More information on the Location Detail product can be found on the [Location Detail Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/location-detail))
 
