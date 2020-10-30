@@ -8,7 +8,9 @@ probability.get_chance(
 )
 ```
 
-Returns an array of `ProbabilityChance` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
+Delivers the risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and year of annual risk.
+
+This method returns an array of `ProbabilityChance` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Probability Chance product can be found on the [Probability Chance Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-chance))
 
