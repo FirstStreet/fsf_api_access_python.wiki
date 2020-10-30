@@ -9,7 +9,9 @@ probability.get_count(
 )
 ```
 
-Returns an array of `ProbabilityCount` product for the given IDs. Optionally creates a csv file. 
+Delivers the total count of properties with flood risk within the location broken down by depth threshold, return period and year.
+
+This method returns an array of `ProbabilityCount` product for the given IDs. Optionally creates a csv file. 
 
 (More information on the Probability Count product can be found on the [Probability Count Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
 
