@@ -8,7 +8,9 @@ adaptation.detail(
 )
 ```
 
-Returns an array of `AdaptationDetail` product for the given **adaptation** IDs. Only **adaptation** IDs are accepted. Optionally creates a csv file. 
+Delivers information on the adaptation project including type, name, scenario it protects against, conveyance, total count properties served, return period (the flooding event that the adaptation can withstand), and adaptation area geometry.
+
+This method returns an array of `AdaptationDetail` product for the given **adaptation** IDs. Only **adaptation** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Adaptation Detail product can be found on the [Adaptation Detail Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/adaptation-detail))
 
