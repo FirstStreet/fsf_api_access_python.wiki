@@ -26,7 +26,7 @@
     * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Summary)
     
     ### **Adaptation**  
-    * [Project](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Project)
+    * [Detail](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Detail)
     * [Details By Location](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Detail-By-Location)
     * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Adaptation-Summary)
     
