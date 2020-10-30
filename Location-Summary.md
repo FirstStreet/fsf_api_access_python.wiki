@@ -9,7 +9,9 @@ location.get_summary(
 )
 ```
 
-Returns an array of `LocationSummary` product for the given IDs and location_type. Optionally creates a csv file
+Includes general summary information for the location including the Flood Factor from 1 (minimal) to 10 (extreme) (property queries only) for other location types it includes the total count of properties as well as the count of properties at risk (with a Flood Factor of 2 or higher). It also includes future risk projection direction, count of historic events, count of adaptation projects that serve the location, and environmental risks for the location.
+
+This method returns an array of `LocationSummary` product for the given IDs and location_type. Optionally creates a csv file
 
 (More information on the Location Summary product can be found on the [Location Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/location-summary))
 
