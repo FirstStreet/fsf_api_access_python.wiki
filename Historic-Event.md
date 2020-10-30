@@ -8,7 +8,9 @@ historic.get_event(
 )
 ```
 
-Returns an array of `HistoricEvent` product for the given **event** IDs. Only **event** IDs are accepted. Optionally creates a csv file. 
+Provides information on the historic event including name, type or cause, date, count of properties in modeled area, count of properties affected, and event geometry.
+
+This method returns an array of `HistoricEvent` product for the given **event** IDs. Only **event** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Historic Event product can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/historic-event))
 
