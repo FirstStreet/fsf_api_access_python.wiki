@@ -9,6 +9,8 @@ adaptation.get_summary(
 )
 ```
 
+Delivers the adaptation IDs for all projects that serve the location.
+
 Returns an array of `AdaptationSummary` product for the given IDs and location_type. Optionally creates a csv file
 
 (More information on the Adaption Summary product can be found on the [Adaptation Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/adaptation-summary))
