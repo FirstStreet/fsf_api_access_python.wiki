@@ -18,15 +18,15 @@ This method returns an array of `Historic Event Tile` product for the given coor
 (More information on the Tile Historic Event product can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-historic-event))
 
 ## Arguments:
-* **coordinate:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve environmental precipitation for.
-* **event_id:** `int`, **event** ids to retrieve environmental precipitation for.
-* **image:** `bool`, whether to create a image for the retrieved data.
-* **output_dir:** `string`, location to output the created CSV (if `csv` is True).
+* **coordinate:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event.
+* **event_id:** `int`, the event ID to retrieve the tile for.
+* **image:** `bool`, whether to create an image for the retrieved data.
+* **output_dir:** `string`, location to output the created image (if `image` is True).
 
 ## Example (Command Line):
 ```bash
-# Call tile.get_probability_depth on a list with 2 coordinates
-python -m firststreet -p tile.get_probability_depth -i (10,942,1715);(12,942,1715) -year 2050 -return_period 500
+# Call tile.get_historic_event on a list with 2 coordinates
+python -m firststreet -p tile.get_historic_event -i (12,942,1715) -event_id 14
 ```
 
 ## Example (Python File):
@@ -36,18 +36,17 @@ python -m firststreet -p tile.get_probability_depth -i (10,942,1715);(12,942,171
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call tile.get_probability_depth on a list with 1 county FSID
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(10,942,1715), (12,942,1715)], year=2050, return_period=500)
+# Call tile.get_historic_event on a list with 1 county FSID
+tile_probability_depth = fs.tile.get_historic_event(coordinate=[(10,942,1715), (12,942,1715)], event_id=10)
 
-# Call tile.get_probability_depth on a file of SearchItems
-tile_probability_depth = fs.tile.get_probability_depth("sample.txt", csv=True)
+# Call tile.get_historic_event on a file of SearchItems
+tile_probability_depth = fs.tile.get_historic_event("sample.txt", csv=True)
 ```
 
-## Tile Probability Depth Objects
-### TileProbabilityDepth Object
+## Tile Historic Event Objects
+### TileHistoricEvent Object
 | Key | Type | Description | Example |
 |-|-|-|-|
 | coordinate | tuple | A zoom, X, Y coordinate, with the X and Y value based on the Mercator Projection | (10,942,1715) |
-| year | int | Year of annual risk - 2020, 2035, 2050 | 2050 |
-| returnPeriod | int | Return period - 500, 100, 20, 5, or 2 | 100 |
+| event_id | int | The provided event ID | 10 |
 | image | bytes | The tile image in raw bytes | b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x01\x00... |
