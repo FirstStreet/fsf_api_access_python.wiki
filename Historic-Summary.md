@@ -16,7 +16,7 @@ This method returns an array of `HistoricSummary` product for the given IDs. Opt
 (More information on the Historic Summary product can be found on the [Historic Summary Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/historic-summary))
 
 ## Arguments:
-* **search_items:** `list/file of EventIds`, **events** to retrieve historic event information for.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve historic summary information for.
 * **location_type:** `string`, one of `{property, neighborhood, city, zcta, tract, county, cd, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
