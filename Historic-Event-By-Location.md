@@ -45,6 +45,6 @@ historic_event = fs.historic.get_event("sample.txt", csv=True)
 ### Output:
 List with 2 items:
 
-1. List of `HistoricSummary` products (See the [HistoricSummary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Summary) page for more information)
+1. List of `HistoricSummary` products (See the [Historic Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Summary) page for more information)
 
-2. List of `HistoricEvent` products (See the [HistoricEvent](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Event) page for more information)
+2. List of `HistoricEvent` products (See the [Historic Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Event) page for more information)
