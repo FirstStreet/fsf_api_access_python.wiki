@@ -9,7 +9,9 @@ historic.get_events_by_location(
 )
 ```
 
-This method first runs the `HistoricSummary` product for the given IDs to get all relevant historic event ids in the given location IDs, then runs the `HistoricEvent` product on the extracted historic events. Finally, it returns an array of array of `HistoricSummary` and `HistoricEvent` products for the given IDs. Optionally creates a csv file. 
+This method first runs the `HistoricSummary` product for the given IDs to get all relevant historic event ids in the given location IDs, then runs the `HistoricEvent` product on the extracted historic events. 
+
+This method returns an array of array of `HistoricSummary` and `HistoricEvent` products for the given IDs. Optionally creates a csv file. 
 
 ## Arguments:
 * **search_items:** `list/file of EventIds`, **events** to retrieve historic event information for.
