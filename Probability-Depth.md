@@ -8,7 +8,11 @@ probability.get_depth(
 )
 ```
 
-Returns an array of `ProbabilityDepth` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
+Delivers the flood depth (in centimeters) for flooding to the building footprint broken down by return period and year of annual risk.
+
+The low, mid, high likelihood is returned as [DepthThresholdData] within the associated threshold and year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as [DepthChanceData] and are broken down by the following years within the [DepthChance] model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050.
+
+This method returns an array of `ProbabilityDepth` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Probability Depth product can be found on the [Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-depth))
 
