@@ -37,8 +37,8 @@
     * [Precipitation](https://github.com/FirstStreet/fsf_api_access_python/wiki/Environmental-Precipitation)
     
     ### **Tiles**  
-    * [Probability Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Probability-Depth)
-    * [Historic Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Historic-Event)
+    * [Probability Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Probability-Depth)
+    * [Historic Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Historic-Event)
 
   * **Update**
     * [Updating the Library](https://github.com/FirstStreet/fsf_api_access_python/wiki/Updating-the-Library)
