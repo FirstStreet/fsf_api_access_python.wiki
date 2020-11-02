@@ -1,34 +1,34 @@
 ## 1.  Set the environmental variable. 
 
-    **[Reminder] Keep your API key safe, and do not share it with others!**   
-    **[NOTE] This method will always generate a CSV.**
+**[Reminder] Keep your API key safe, and do not share it with others!**   
+**[NOTE] This method will always generate a CSV.**
 
-    ## **MacOS or Linux** 
-        [Required] Open a `bash terminal` and set an Environmental Variable with the `variable_name` as `FSF_API_KEY` and the `variable_value` with the `API_KEY` with the command
-    ```shell script
-    export FSF_API_KEY=your personal API key
-    ``` 
-    
-    ## **Windows** 
-    [Required] Set an Environmental Variable with the `variable_name` as `FSF_API_KEY` and the `variable_value` with the `API_KEY`.
-    
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.1.png)
-    
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.2.png)
-    
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.3.png)
+### **MacOS or Linux** 
+[Required] Open a `bash terminal` and set an Environmental Variable with the `variable_name` as `FSF_API_KEY` and the `variable_value` with the `API_KEY` with the command
+```shell script
+export FSF_API_KEY=your personal API key
+``` 
+
+### **Windows** 
+[Required] Set an Environmental Variable with the `variable_name` as `FSF_API_KEY` and the `variable_value` with the `API_KEY`.
+
+![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.1.png)
+
+![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.2.png)
+
+![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.3.png)
 
 ## 2. Open/Re-open a `powershell console` / `bash terminal` and navigate to the project directory. Next, call one of the methods described below in the `Products` section through the command line. See the `Examples` section in the individual products for more examples.
-    ```sh
-    cd /path/to/project
-   
-    python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_name> -l <lookup_type>
-    ```
+
+```sh
+cd /path/to/project
+
+python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_name> -l <lookup_type>
+```
+
+![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.2.1.png)
     
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.2.1.png)
-    
-<a name="commandline"></a>
-### [Command Line Argument Details:](#toc)
+### Command Line Argument Details:
 
 - `-p/--product PRODUCT`: [REQUIRED] The product to call from the API
 
