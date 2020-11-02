@@ -9,15 +9,13 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 ```
 
-<a name="client-init"></a>
-#### [Client Initialization Details](#toc)
+#### Client Initialization Details
 
 ```python
 firststreet.FirstStreet(api_key, [connection_limit], [rate_limit], [rate_period], [version], [log])
 ```
 
-<a name="client-arguments"></a>
-#### [Arguments](#toc)
+#### Arguments
 * api_key `string`: The assigned API key to access the API.
 * connection_limit `int=100`: The max number of connections to make
 * rate_limit `int=20000`: The max number of requests during the period
@@ -25,7 +23,22 @@ firststreet.FirstStreet(api_key, [connection_limit], [rate_limit], [rate_period]
 * version `string= v1`: The version of the API to access. Defaults to the current version.
 * log `bool= True`: Setting for whether to log info or not. Defaults to True.
 
-## 2. Call one of the methods described below in the `Products` section with the required arguments. See the `Examples` section for more examples.
+
+
+***
+
+## NOTE: If you are using Jupyter Notebook, add the following to the top of the file before the client initialization above to allow the jupyter notebook and download loops to work correctly
+
+#### Example:
+```python
+# Setup For Notebook only
+import nest_asyncio
+nest_asyncio.apply()
+
+firststreet.FirstStreet(api_key, [connection_limit], [rate_limit], [rate_period], [version], [log])
+```
+
+## 2. Call one of the methods described below in the `Products` section with the required arguments. See the `Examples` section in each product page for more examples.
 ```python
 fs.<product>.<product_subtype>(<search_items: list>, <lookup_type: string>, <csv: boolean>)
 ```
@@ -41,12 +54,3 @@ OR
 ## 3. Run the python script.
 
 ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//2.3.1.png)
-
-
-## 4. If you are using Jupyter Notebook: Add the following to the top of the file before the client initialization to allow the jupyter notebook and download loops to work correctly
-
-```python
-# Setup For Notebook only
-import nest_asyncio
-nest_asyncio.apply()
-```
