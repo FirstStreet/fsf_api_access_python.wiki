@@ -1,6 +1,7 @@
-1.  Set the environmental variable. 
+## 1.  Set the environmental variable. 
 
-    **[Reminder] Keep your API key safe, and do not share it with others!** [NOTE] This method will always generate a CSV. 
+    **[Reminder] Keep your API key safe, and do not share it with others!**   
+    **[NOTE] This method will always generate a CSV.**
 
     ## **MacOS or Linux** 
         [Required] Open a `bash terminal` and set an Environmental Variable with the `variable_name` as `FSF_API_KEY` and the `variable_value` with the `API_KEY` with the command
@@ -17,7 +18,7 @@
     
     ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.1.3.png)
 
-2. Open/Re-open a `powershell console` / `bash terminal` and navigate to the project directory. Next, call one of the methods described below in the `Products` section through the command line. See the `Examples` section for more examples.
+## 2. Open/Re-open a `powershell console` / `bash terminal` and navigate to the project directory. Next, call one of the methods described below in the `Products` section through the command line. See the `Examples` section in the individual products for more examples.
     ```sh
     cd /path/to/project
    
@@ -43,7 +44,7 @@
     
 - `[-i/--search_items SEARCH_ITEM]`: [OPTIONAL] The Search Items to search for with the product. 
 
-    **NOTE** THE LIST MUST BE A SEPRATED WITH A SEMICOLON (;) INSTEAD OF A COMMA
+    **NOTE** The search_item list must be separated with a semicolon (;) instead of a comma
 
     Example: ```-i 541114211;541229206```
     
