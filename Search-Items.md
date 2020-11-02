@@ -1,4 +1,4 @@
-For every product, a list or file of `search items` must be provided to the product call. 
+For most products, a list or file of `search items` must be provided to the product call. 
 There are 3 types of `search items` corresponding to the 3 types of lookups. 
 (More information on the Lookup types can be found on the [Lookups Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/lookups))
 
