@@ -25,10 +25,10 @@ This method returns an array of `ProbabilityDepth` product for the given **prope
 ## Example (Command Line):
 ```bash
 # Call probability.get_depth on a list with 2 FSIDs
-python -m firststreet -p probability.get_depth -i 190836953;193139123
+python -m firststreet -p probability.get_depth -s 190836953;193139123
 
 # Call probability.get_depth on a file of SearchItems
-python -m firststreet -p probability.get_depth -f sample.txt
+python -m firststreet -p probability.get_depth -s sample.txt
 ```
 
 ## Example (Python File):
