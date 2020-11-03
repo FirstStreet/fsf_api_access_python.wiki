@@ -25,7 +25,7 @@ lst = [362493883, (40.792505, -73.951949), "1220 5th Ave, New York, NY"]
 
 #### Example 2 (Command line argument for list of `search items`):
 ```bash
--i 362493883;(40.792505,-73.951949);"1220 5th Ave, New York, NY"
+-s 362493883;(40.792505,-73.951949);"1220 5th Ave, New York, NY"
 ```
 
 #### Example 3 (File of `search items`):
