@@ -37,10 +37,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_chance on a list with 2 property FSIDs
-probability_chance = fs.probability.get_chance([190836953, 193139123])
+probability_chance = fs.probability.get_chance(search_items=[190836953, 193139123])
 
 # Call probability.get_chance on a file of SearchItems
-probability_chance = fs.probability.get_chance("sample.txt", csv=True)
+probability_chance = fs.probability.get_chance(search_items="sample.txt", csv=True)
 ```
 
 ## Probability Chance Objects
