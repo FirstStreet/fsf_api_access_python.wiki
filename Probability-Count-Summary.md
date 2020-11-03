@@ -7,6 +7,7 @@ probability.get_count_summary(
     output_dir='/output'
 )
 ```
+Delivers the total count of locations with flood risk corresponding with the property broken down by depth threshold, return period and year.
 
 Returns an array of `ProbabilityCountSummary` product for the given **property** IDs. Only **property** IDs are accepted. Optionally creates a csv file. 
 
