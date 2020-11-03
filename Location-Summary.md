@@ -23,14 +23,18 @@ This method returns an array of `LocationSummary` product for the given IDs and 
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call location.get_summary on a list with 3 property FSIDs
 ```bash
-# Call location.get_summary on a list with 3 property FSIDs
 python -m firststreet -p location.get_summary -i 511447411;511447412;511447413 -l property
+```
 
-# Call location.get_summary on a list with 1 state FSID
+#### Call location.get_summary on a list with 1 state FSID
+```bash
 python -m firststreet -p location.get_summary -i 19 -l state
+```
 
-# Call location.get_summary on a file of SearchItems
+#### Call location.get_summary on a file of SearchItems
+```bash
 python -m firststreet -p location.get_summary -f sample.txt -l property
 ```
 
@@ -67,6 +71,7 @@ location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | riskDirection | int | The location's risk direction represented in a numeric value based on the change in risk for the location from 2020 to 2050 for the climate model realization of the RCP 4.5 mid emissions scenario.  -1 = decreasing 0 = stationary 1 = increasing | 1 |
 | historic | int | The total count of modeled historic events that inundated the location. Inundation is defined as having flood depth >0 for property queries or >1 property with >0 flood depth for higher-level locations. Flood depth is calculated at the lowest elevation of the building footprint (largest if more than 1 exists, or property centroid where footprint does not exist). | 5 |
 | environmentalRisk | int | Denotes what environmental risks impact the location represented in a numeric value.  1 = precipitation 2 = precipitation and sea level rise 3 = precipitation, sea level rise and hurricane storm surge  Coastal areas on the East Coast and Hawaii will return 3, other coastal areas will return 2 and all other locations will return 1. | 1 |
