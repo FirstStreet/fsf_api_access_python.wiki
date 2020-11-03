@@ -39,10 +39,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_depth on a list with 2 property FSIDs
-probability_depth = fs.probability.get_depth([190836953, 193139123])
+probability_depth = fs.probability.get_depth(search_items=[190836953, 193139123])
 
 # Call probability.get_depth on a file of SearchItems
-probability_depth = fs.probability.get_depth("sample.txt", csv=True)
+probability_depth = fs.probability.get_depth(search_items="sample.txt", csv=True)
 ```
 
 ## Probability Depth Objects
