@@ -11,23 +11,37 @@ probability.get_count(
 
 Delivers the total count of properties with flood risk within the location broken down by depth threshold, return period and year.
 
-This method returns an array of `ProbabilityCount` product for the given IDs. Optionally creates a csv file. 
+This method returns an array of `ProbabilityCount` product for the given IDs. All location types **EXCEPT property** IDs are accepted. Optionally creates a csv file. 
 
 (More information on the Probability Count product can be found on the [Probability Count Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/probability-count))
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, **property** parcels to retrieve probability count for.
+* **search_items:** `list/file of SearchItems`, **non-property** parcels to retrieve probability count for.
 * **location_type:** `string`, one of `{neighborhood, city, zcta, tract, county, cd, state}`, for the search item type.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call probability.get_count on a list of FSIDs
 ```bash
-# Call probability.get_count on a list with 2 FSIDs
-python -m firststreet -p probability.get_count -i 19;31 -l state
+python -m firststreet -p probability.get_count -s 7924;631054 -l neighborhood
 
-# Call probability.get_count on a file of SearchItems
-python -m firststreet -p probability.get_count -f sample.txt -l state
+python -m firststreet -p probability.get_count -s 1935265;3958002 -l city
+
+python -m firststreet -p probability.get_count -s 50158;43935 -l zcta
+
+python -m firststreet -p probability.get_count -s 39061007100;39153531702 -l tract
+
+python -m firststreet -p probability.get_count -s 19047;39027 -l county
+
+python -m firststreet -p probability.get_count -s 3903;3915 -l cd
+
+python -m firststreet -p probability.get_count -s 19;39 -l state
+```
+
+#### Call probability.get_count on a file of SearchItems
+```bash
+python -m firststreet -p probability.get_count -s sample.txt -l state
 ```
 
 ## Example (Python File):
@@ -37,11 +51,17 @@ python -m firststreet -p probability.get_count -f sample.txt -l state
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call probability.get_count on a list with 2 state FSIDs
-probability_count = fs.probability.get_count([19, 31], "state", csv=True)
+# Call probability.get_count on a list of FSIDs
+probability_count = fs.probability.get_count(search_items=[7924, 631054], probability_type="neighborhood", csv=True)
+probability_count = fs.probability.get_count(search_items=[1935265, 3958002], probability_type="city", csv=True)
+probability_count = fs.probability.get_count(search_items=[50158, 43935], probability_type="zcta", csv=True)
+probability_count = fs.probability.get_count(search_items=[39061007100, 39153531702], probability_type="tract", csv=True)
+probability_count = fs.probability.get_count(search_items=[19047, 39027], probability_type="county", csv=True)
+probability_count = fs.probability.get_count(search_items=[3903, 3915], probability_type="cd", csv=True)
+probability_count = fs.probability.get_count(search_items=[19, 39], probability_type="state", csv=True)
 
 # Call probability.get_count on a file of SearchItems
-probability_count = fs.probability.get_count("sample.txt", "state", csv=True)
+probability_count = fs.probability.get_count(search_items="sample.txt", probability_type="property", csv=True)
 ```
 
 ## Probability Count Objects
