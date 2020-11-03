@@ -36,10 +36,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_cumulative on a list with 2 property FSIDs
-probability_cumulative = fs.probability.get_cumulative([190836953, 193139123])
+probability_cumulative = fs.probability.get_cumulative(search_items=[190836953, 193139123])
 
 # Call probability.get_cumulative on a file of SearchItems
-probability_cumulative = fs.probability.get_cumulative("sample.txt", csv=True)
+probability_cumulative = fs.probability.get_cumulative(search_items="sample.txt", csv=True)
 ```
 
 ## Probability Cumulative Objects
