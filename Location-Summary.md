@@ -55,16 +55,17 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call location.get_summary on a list of FSIDs
-location_summary = fs.location.get_summary([511447411, 511447412, 511447413], "property")
-location_summary = fs.location.get_summary([7924, 631054], "neighborhood")
-location_summary = fs.location.get_summary([1935265, 3958002], "city")
-location_summary = fs.location.get_summary([50158, 43935], "zcta")
-location_summary = fs.location.get_summary([39061007100, 39153531702], "tract")
-location_summary = fs.location.get_summary([19047, 39027], "county")
-location_summary = fs.location.get_summary([3903, 3915], "cd")
-location_summary = fs.location.get_summary([19, 39], "state")
+location_summary = fs.location.get_summary(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+location_summary = fs.location.get_summary(search_items=[7924, 631054], location_type="neighborhood", csv=True)
+location_summary = fs.location.get_summary(search_items=[1935265, 3958002], location_type="city", csv=True)
+location_summary = fs.location.get_summary(search_items=[50158, 43935], location_type="zcta", csv=True)
+location_summary = fs.location.get_summary(search_items=[39061007100, 39153531702], location_type="tract", csv=True)
+location_summary = fs.location.get_summary(search_items=[19047, 39027], location_type="county", csv=True)
+location_summary = fs.location.get_summary(search_items=[3903, 3915], location_type="cd", csv=True)
+location_summary = fs.location.get_summary(search_items=[19, 39], location_type="state", csv=True)
+
 # Call location.get_summary on a file of SearchItems
-location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
+location_summary = fs.location.get_summary(search_items="sample.txt", location_type="property", csv=True)
 ```
 
 ## Location Summary Objects
