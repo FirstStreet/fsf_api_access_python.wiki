@@ -23,10 +23,10 @@ This method returns an array of `ProbabilityChance` product for the given **prop
 ## Example (Command Line):
 ```bash
 # Call probability.get_chance on a list with 2 FSIDs
-python -m firststreet -p probability.get_chance -i 190836953;392804911
+python -m firststreet -p probability.get_chance -s 190836953;392804911
 
 # Call probability.get_chance on a file of SearchItems
-python -m firststreet -p probability.get_chance -f sample.txt
+python -m firststreet -p probability.get_chance -s sample.txt
 ```
 
 ## Example (Python File):
