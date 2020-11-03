@@ -33,10 +33,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_count_summary on a list with 2 property FSIDs
-probability_count_summary = fs.probability.get_count_summary([190836953, 193139123])
+probability_count_summary = fs.probability.get_count_summary(search_items=[190836953, 193139123])
 
 # Call probability.get_count_summary on a file of SearchItems
-probability_count_summary = fs.probability.get_count_summary("sample.txt", csv=True)
+probability_count_summary = fs.probability.get_count_summary(search_items="sample.txt", csv=True)
 ```
 ## Probability Count-Summary Objects
 ### ProbabilityCountSummary Object
