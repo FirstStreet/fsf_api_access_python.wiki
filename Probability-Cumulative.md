@@ -22,10 +22,10 @@ This method returns an array of `ProbabilityCumulative` product for the given **
 ## Example (Command Line):
 ```bash
 # Call probability.get_cumulative on a list with 2 FSIDs
-python -m firststreet -p probability.get_cumulative -i 190836953;392804911
+python -m firststreet -p probability.get_cumulative -s 190836953;392804911
 
 # Call probability.get_cumulative on a file of SearchItems
-python -m firststreet -p probability.get_cumulative -f sample.txt
+python -m firststreet -p probability.get_cumulative -s sample.txt
 ```
 
 ## Example (Python File):
