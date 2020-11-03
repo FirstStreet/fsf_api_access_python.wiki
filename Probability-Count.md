@@ -52,16 +52,16 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_count on a list of FSIDs
-probability_count = fs.probability.get_count(search_items=[7924, 631054], probability_type="neighborhood", csv=True)
-probability_count = fs.probability.get_count(search_items=[1935265, 3958002], probability_type="city", csv=True)
-probability_count = fs.probability.get_count(search_items=[50158, 43935], probability_type="zcta", csv=True)
-probability_count = fs.probability.get_count(search_items=[39061007100, 39153531702], probability_type="tract", csv=True)
-probability_count = fs.probability.get_count(search_items=[19047, 39027], probability_type="county", csv=True)
-probability_count = fs.probability.get_count(search_items=[3903, 3915], probability_type="cd", csv=True)
-probability_count = fs.probability.get_count(search_items=[19, 39], probability_type="state", csv=True)
+probability_count = fs.probability.get_count(search_items=[7924, 631054], location_type="neighborhood", csv=True)
+probability_count = fs.probability.get_count(search_items=[1935265, 3958002], location_type="city", csv=True)
+probability_count = fs.probability.get_count(search_items=[50158, 43935], location_type="zcta", csv=True)
+probability_count = fs.probability.get_count(search_items=[39061007100, 39153531702], location_type="tract", csv=True)
+probability_count = fs.probability.get_count(search_items=[19047, 39027], location_type="county", csv=True)
+probability_count = fs.probability.get_count(search_items=[3903, 3915], location_type="cd", csv=True)
+probability_count = fs.probability.get_count(search_items=[19, 39], location_type="state", csv=True)
 
 # Call probability.get_count on a file of SearchItems
-probability_count = fs.probability.get_count(search_items="sample.txt", probability_type="property", csv=True)
+probability_count = fs.probability.get_count(search_items="sample.txt", location_type="property", csv=True)
 ```
 
 ## Probability Count Objects
