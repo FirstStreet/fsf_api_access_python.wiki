@@ -23,15 +23,28 @@ This method returns an array of `LocationDetail` product for the given IDs and l
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call location.get_detail on a list of FSIDs
 ```bash
-# Call location.get_detail on a list with 3 property FSIDs
-python -m firststreet -p location.get_detail -i 511447411;511447412;511447413 -l property
+python -m firststreet -p location.get_detail -s 511447411;511447412;511447413 -l property
 
-# Call location.get_detail on a list with 1 state FSID
-python -m firststreet -p location.get_detail -i 19 -l state
+python -m firststreet -p location.get_detail -s 7924;631054 -l neighborhood
 
-# Call location.get_detail on a file of SearchItems
-python -m firststreet -p location.get_detail -f sample.txt -l property
+python -m firststreet -p location.get_detail -s 1935265;3958002 -l city
+
+python -m firststreet -p location.get_detail -s 50158;43935 -l zcta
+
+python -m firststreet -p location.get_detail -s 39061007100;39153531702 -l tract
+
+python -m firststreet -p location.get_detail -s 19047;39027 -l county
+
+python -m firststreet -p location.get_detail -s 3903;3915 -l cd
+
+python -m firststreet -p location.get_detail -s 19;39 -l state
+```
+
+#### Call location.get_detail on a file of SearchItems
+```bash
+python -m firststreet -p location.get_detail -s sample.txt -l property
 ```
 
 ## Example (Python File):
@@ -41,14 +54,18 @@ python -m firststreet -p location.get_detail -f sample.txt -l property
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call location.get_detail on a list with 3 property FSIDs
-location_detail = fs.location.get_detail([511447411, 511447412, 511447413], "property")
-
-# Call location.get_detail on a list with 1 state FSID
-location_detail = fs.location.get_detail([19], "state")
+# Call location.get_detail on a list of FSIDs
+location_summary = fs.location.get_detail(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+location_summary = fs.location.get_detail(search_items=[7924, 631054], location_type="neighborhood", csv=True)
+location_summary = fs.location.get_detail(search_items=[1935265, 3958002], location_type="city", csv=True)
+location_summary = fs.location.get_detail(search_items=[50158, 43935], location_type="zcta", csv=True)
+location_summary = fs.location.get_detail(search_items=[39061007100, 39153531702], location_type="tract", csv=True)
+location_summary = fs.location.get_detail(search_items=[19047, 39027], location_type="county", csv=True)
+location_summary = fs.location.get_detail(search_items=[3903, 3915], location_type="cd", csv=True)
+location_summary = fs.location.get_detail(search_items=[19, 39], location_type="state", csv=True)
 
 # Call location.get_detail on a file of SearchItems
-location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
+location_summary = fs.location.get_detail(search_items="sample.txt", location_type="property", csv=True)
 ```
 
 ## Location Detail Objects
@@ -77,6 +94,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 93099 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | city | Array[dict] | The neighborhood's city as a dictionary object including the city FSID and name. | [{'fsid': 3907454, 'name': 'Boardman'}] |
 | name | string | The neighborhood's name. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | 'Golf Land Estates' |
 | subtype | string | The neighborhood's subtype code. | N |
@@ -88,6 +106,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3923618 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The city name. | Brooklyn |
 | lsad | int | The legal/statistical area description (LSAD) as provided by the census which describes the particular typology for each geographic entity; that is, whether the entity is a borough, city, town, or township, among others. | 25 |
 | zcta | Array[dict] | The city's ZIP code tabulation area (ZCTA) provided by the Census Bureau as an array of dictionary object including the zcta FSID and name. | [{'fsid': 44092, 'name': '44092'}, {'fsid': 44094, 'name': '44094'}, {'fsid': 44095, 'name': '44095'}] |
@@ -100,6 +119,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 44095 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | int | The zcta name. | 44095 |
 | county | Array[dict] | The zcta's county as an array of dict including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
 | city | Array[dict] | The city or cities the zcta is associated with as an array of dict information including each associated city's name and FSID. | [{'fsid': 3923618, 'name': 'Eastlake'}, {'fsid': 3941398, 'name': 'Lakeline'}, {'fsid': 3976834, 'name': 'Timberlake'}, {'fsid': 3985036, 'name': 'Wickliffe'}, {'fsid': 3985484, 'name': 'Willoughby'}, {'fsid': 3985638, 'name': 'Willowick'}] |
@@ -110,6 +130,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 39119912800 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 39119912800 |
 | county | dict | The tract's county as a dictionary object including the county FSID and name. | {'fsid': 39119, 'name': 'Muskingum County'} |
 | state | dict | The city's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
@@ -119,6 +140,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 31003 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 31003 |
 | name | string | The county name. | Broome |
 | isCoastal | boolean | A boolean field indicating if the county is in a coastal area. | false |
@@ -132,6 +154,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3904 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | district | string | The name associated with the congressional district. | Ohio Congressional District 4 |
 | congress | int | Denotes the session of congress from which the boundary was drawn. | 116 |
 | county | Array[dict] | The county or counties the congressional district is associated with as an array of dictionary object information including each associated county's name and FSID. | [{'fsid': 39003, 'name': 'Allen County'}, {'fsid': 39011, 'name': 'Auglaize County'}, ...] |
@@ -142,6 +165,7 @@ location_detail = fs.location.get_detail("sample.txt", "property", csv=True)
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the state | Iowa |
 | fips | int | The Federal Information Processing Standards code for the state. | 19 |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the state. | See [Geometry] |
