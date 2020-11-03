@@ -36,7 +36,7 @@ python -m firststreet -p probability.get_chance -f sample.txt
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call probability.get_chance on a list with 3 property FSIDs
+# Call probability.get_chance on a list with 2 property FSIDs
 probability_chance = fs.probability.get_chance([190836953, 193139123])
 
 # Call probability.get_chance on a file of SearchItems
