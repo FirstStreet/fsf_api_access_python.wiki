@@ -42,13 +42,13 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
 
     Example: ```-v v1```
     
-- `[-i/--search_items SEARCH_ITEM]`: [OPTIONAL] The Search Items to search for with the product. 
+- `[-s/--search_items SEARCH_ITEMS]`: [OPTIONAL] The Search Items to search for with the product. 
 
     **NOTE** The search_item list must be separated with a semicolon (;) instead of a comma
 
-    Example: ```-i 541114211;541229206```
+    Example: ```-s 541114211;541229206```
     
-- `[-l/--location LOOKUP_TYPE]`: [OPTIONAL] The lookup location type (property, neighborhood, city, zcta, tract, county, cd, state)
+- `[-l/--location_type LOCATION_TYPE]`: [OPTIONAL] The lookup location type (property, neighborhood, city, zcta, tract, county, cd, state)
 
     Example: ```-l property```
     
@@ -68,10 +68,6 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
 
     Example: ```-l False```
     
-- `[-e/--extra_param EXTRA_PARAM]`: [OPTIONAL] Adds the argument to the end of the endpoint call
-
-    Example: ```-e extra_param```
-    
 - `[-year/--year YEAR]`: [OPTIONAL] The year to use for the `Probability Depth Tile` product
 
     Example: ```-year 2050```
@@ -83,21 +79,3 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
 - `[-event_id/--event_id EVENT_ID]`: [OPTIONAL] The event id to use for the `Historic Event Tile` product
 
     Example: ```-event_id 3```
-    
-- `[-f/--file FILE]`: [OPTIONAL] A file of Search Items (one per line) to search for with the product
-
-    Example: ```-f sample.txt```
-
-    Content of a sample text file. Note that the file must be in the same directory as the project:
-    ```text
-    541114211
-    540456284
-    541229206
-    540563324
-    541262690
-    540651172
-    ```
-  
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//4.4.1.png)
-    
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//4.4.2.png)
