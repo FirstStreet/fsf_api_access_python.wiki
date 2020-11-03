@@ -23,19 +23,28 @@ This method returns an array of `LocationSummary` product for the given IDs and 
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
-#### Call location.get_summary on a list with 3 property FSIDs
+#### Call location.get_summary on a list of FSIDs
 ```bash
-python -m firststreet -p location.get_summary -i 511447411;511447412;511447413 -l property
-```
+python -m firststreet -p location.get_summary -s 511447411;511447412;511447413 -l property
 
-#### Call location.get_summary on a list with 1 state FSID
-```bash
-python -m firststreet -p location.get_summary -i 19 -l state
+python -m firststreet -p location.get_summary -s 7924;631054 -l neighborhood
+
+python -m firststreet -p location.get_summary -s 1935265;3958002 -l city
+
+python -m firststreet -p location.get_summary -s 50158;43935 -l zcta
+
+python -m firststreet -p location.get_summary -s 39061007100;39153531702 -l tract
+
+python -m firststreet -p location.get_summary -s 19047;39027 -l county
+
+python -m firststreet -p location.get_summary -s 3903;3915 -l cd
+
+python -m firststreet -p location.get_summary -s 19;39 -l state
 ```
 
 #### Call location.get_summary on a file of SearchItems
 ```bash
-python -m firststreet -p location.get_summary -f sample.txt -l property
+python -m firststreet -p location.get_summary -s sample.txt -l property
 ```
 
 ## Example (Python File):
@@ -45,12 +54,15 @@ python -m firststreet -p location.get_summary -f sample.txt -l property
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call location.get_summary on a list with 3 property FSIDs
+# Call location.get_summary on a list of FSIDs
 location_summary = fs.location.get_summary([511447411, 511447412, 511447413], "property")
-
-# Call location.get_summary on a list with 1 state FSID
-location_summary = fs.location.get_summary([19], "state")
-
+location_summary = fs.location.get_summary([7924, 631054], "neighborhood")
+location_summary = fs.location.get_summary([1935265, 3958002], "city")
+location_summary = fs.location.get_summary([50158, 43935], "zcta")
+location_summary = fs.location.get_summary([39061007100, 39153531702], "tract")
+location_summary = fs.location.get_summary([19047, 39027], "county")
+location_summary = fs.location.get_summary([3903, 3915], "cd")
+location_summary = fs.location.get_summary([19, 39], "state")
 # Call location.get_summary on a file of SearchItems
 location_summary = fs.location.get_summary("sample.txt", "property", csv=True)
 ```
