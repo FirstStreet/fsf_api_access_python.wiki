@@ -22,12 +22,21 @@ This method returns an array of `FemaNfip` product for the given IDs and locatio
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call fema.get_nfip on a list of FSIDs
 ```bash
-# Call fema.get_nfip on a list with 2 state FSIDs
-python -m firststreet -p fema.get_nfip -i 19;31 -l state
+python -m firststreet -p fema.get_nfip -s 50156;50158;43935 -l zcta
 
-# Call fema.get_nfip on a file of SearchItems
-python -m firststreet -p fema.get_nfip -f sample.txt -l state
+python -m firststreet -p fema.get_nfip -s 19153004900;39061007100;39153531702 -l tract
+
+python -m firststreet -p fema.get_nfip -s 19163;19047;39027 -l county
+
+python -m firststreet -p fema.get_nfip -s 19;39 -l state
+```
+
+#### Call fema.get_nfip on a file of SearchItems
+```bash
+python -m firststreet -p fema.get_nfip -s sample_property.txt -l property
+python -m firststreet -p fema.get_nfip -s sample_neighborhood.txt -l neighborhood
 ```
 
 ## Example (Python File):
@@ -37,11 +46,18 @@ python -m firststreet -p fema.get_nfip -f sample.txt -l state
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call fema.get_nfip on a list with 2 state FSID
-fema_nfip = fs.fema.get_nfip([19, 31], "state")
+import firststreet
+api_key = os.getenv("FSF_API_KEY")
+fs = firststreet.FirstStreet(api_key)
+
+# Call fema.get_nfip on a list of FSIDs
+fema_nfip = fs.fema.get_nfip(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items=[19163, 19047, 39027], location_type="county", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items=[19, 39], location_type="state", csv=True)
 
 # Call fema.get_nfip on a file of SearchItems
-fema_nfip = fs.fema.get_nfip("sample.txt", "state", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items="sample.txt", location_type="property", csv=True)
 ```
 
 ## FemaNfip Objects
