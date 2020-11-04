@@ -20,12 +20,14 @@ This method returns an array of `HistoricEvent` product for the given **event** 
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call historic.get_event on a list with 2 FSIDs
 ```bash
-# Call historic.get_event on a list with 2 FSIDs
-python -m firststreet -p historic.get_event -i 10;12
+python -m firststreet -p historic.get_event -s 10;12
+```
 
-# Call historic.get_event on a file of SearchItems
-python -m firststreet -p historic.get_event -f sample.txt
+#### Call historic.get_event on a file of SearchItems
+```bash
+python -m firststreet -p historic.get_event -s sample.txt
 ```
 
 ## Example (Python File):
