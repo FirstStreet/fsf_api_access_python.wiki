@@ -28,7 +28,7 @@ python -m firststreet -p probability.get_chance -s 190836953;392804911
 
 #### Call probability.get_chance on a file of SearchItems
 ```bash
-python -m firststreet -p probability.get_chance -s sample.txt
+python -m firststreet -p probability.get_chance -s sample_property.txt
 ```
 
 ## Example (Python File):
@@ -42,7 +42,7 @@ fs = firststreet.FirstStreet("api-key")
 probability_chance = fs.probability.get_chance(search_items=[190836953, 193139123])
 
 # Call probability.get_chance on a file of SearchItems
-probability_chance = fs.probability.get_chance(search_items="sample.txt", csv=True)
+probability_chance = fs.probability.get_chance(search_items="sample_property.txt", csv=True)
 ```
 
 ## Probability Chance Objects
