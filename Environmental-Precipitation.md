@@ -20,12 +20,14 @@ This method returns an array of `EnvironmentalPrecipitation` product for the giv
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call environmental.get_precipitation on a list with 2 state FSIDs
 ```bash
-# Call environmental.get_precipitation on a list with 2 state FSIDs
-python -m firststreet -p environmental.get_precipitation -i 19;31 -l state
+python -m firststreet -p environmental.get_precipitation -i 19117;39027
+```
 
-# Call environmental.get_precipitation on a file of SearchItems
-python -m firststreet -p environmental.get_precipitation -f sample.txt -l state
+#### Call environmental.get_precipitation on a file of SearchItems
+```bash
+python -m firststreet -p environmental.get_precipitation -f sample_county.txt
 ```
 
 ## Example (Python File):
@@ -36,10 +38,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call environmental.get_precipitation on a list with 1 county FSID
-environmental_precipitation = fs.environmental.get_precipitation([19117])
+environmental_precipitation = fs.environmental.get_precipitation([19117, 39027])
 
 # Call environmental.get_precipitation on a file of SearchItems
-environmental_precipitation = fs.environmental.get_precipitation("sample.txt", csv=True)
+environmental_precipitation = fs.environmental.get_precipitation("sample_county.txt", csv=True)
 ```
 
 ## Environmental Precipitation Objects
