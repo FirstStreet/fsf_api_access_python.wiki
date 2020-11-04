@@ -23,11 +23,14 @@ This method returns an array of `ProbabilityDepth` product for the given **prope
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
-```bash
-# Call probability.get_depth on a list with 2 FSIDs
-python -m firststreet -p probability.get_depth -s 190836953;193139123
 
-# Call probability.get_depth on a file of SearchItems
+#### Call probability.get_depth on a list with 2 FSIDs
+```bash
+python -m firststreet -p probability.get_depth -s 190836953;193139123
+```
+
+#### Call probability.get_depth on a file of SearchItems
+```bash
 python -m firststreet -p probability.get_depth -s sample.txt
 ```
 
