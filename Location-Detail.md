@@ -26,25 +26,25 @@ This method returns an array of `LocationDetail` product for the given IDs and l
 #### Call location.get_detail on a list of FSIDs
 ```bash
 python -m firststreet -p location.get_detail -s 511447411;511447412;511447413 -l property
-
 python -m firststreet -p location.get_detail -s 7924;631054 -l neighborhood
-
 python -m firststreet -p location.get_detail -s 1935265;3958002 -l city
-
 python -m firststreet -p location.get_detail -s 50158;43935 -l zcta
-
 python -m firststreet -p location.get_detail -s 39061007100;39153531702 -l tract
-
 python -m firststreet -p location.get_detail -s 19047;39027 -l county
-
 python -m firststreet -p location.get_detail -s 3903;3915 -l cd
-
 python -m firststreet -p location.get_detail -s 19;39 -l state
 ```
 
 #### Call location.get_detail on a file of SearchItems
 ```bash
-python -m firststreet -p location.get_detail -s sample.txt -l property
+python -m firststreet -p location.get_detail -s sample_property.txt -l property
+python -m firststreet -p location.get_detail -s sample_neighborhood.txt -l neighborhood
+python -m firststreet -p location.get_detail -s sample_city.txt -l city
+python -m firststreet -p location.get_detail -s sample_zcta.txt -l zcta
+python -m firststreet -p location.get_detail -s sample_tract.txt -l tract
+python -m firststreet -p location.get_detail -s sample_county.txt -l county
+python -m firststreet -p location.get_detail -s sample_cd.txt -l cd
+python -m firststreet -p location.get_detail -s sample_state.txt -l state
 ```
 
 ## Example (Python File):
@@ -55,17 +55,24 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call location.get_detail on a list of FSIDs
-location_summary = fs.location.get_detail(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
-location_summary = fs.location.get_detail(search_items=[7924, 631054], location_type="neighborhood", csv=True)
-location_summary = fs.location.get_detail(search_items=[1935265, 3958002], location_type="city", csv=True)
-location_summary = fs.location.get_detail(search_items=[50158, 43935], location_type="zcta", csv=True)
-location_summary = fs.location.get_detail(search_items=[39061007100, 39153531702], location_type="tract", csv=True)
-location_summary = fs.location.get_detail(search_items=[19047, 39027], location_type="county", csv=True)
-location_summary = fs.location.get_detail(search_items=[3903, 3915], location_type="cd", csv=True)
-location_summary = fs.location.get_detail(search_items=[19, 39], location_type="state", csv=True)
+location_detail = fs.location.get_detail(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+location_detail = fs.location.get_detail(search_items=[7924, 631054], location_type="neighborhood", csv=True)
+location_detail = fs.location.get_detail(search_items=[1935265, 3958002], location_type="city", csv=True)
+location_detail = fs.location.get_detail(search_items=[50158, 43935], location_type="zcta", csv=True)
+location_detail = fs.location.get_detail(search_items=[39061007100, 39153531702], location_type="tract", csv=True)
+location_detail = fs.location.get_detail(search_items=[19047, 39027], location_type="county", csv=True)
+location_detail = fs.location.get_detail(search_items=[3903, 3915], location_type="cd", csv=True)
+location_detail = fs.location.get_detail(search_items=[19, 39], location_type="state", csv=True)
 
 # Call location.get_detail on a file of SearchItems
-location_summary = fs.location.get_detail(search_items="sample.txt", location_type="property", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_property.txt", location_type="property", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_city.txt", location_type="city", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_tract.txt", location_type="tract", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_county.txt", location_type="county", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_cd.txt", location_type="cd", csv=True)
+location_detail = fs.location.get_detail(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Location Detail Objects
@@ -85,9 +92,8 @@ location_summary = fs.location.get_detail(search_items="sample.txt", location_ty
 | cd | dict | The property's congressional district as a dictionary object including the congressional district FSID and name. | {'fsid': 5103, 'name': 'Virginia Congressional District 3'} |
 | state | dict | The property's state as a dictionary object including the state FSID and name. | {'fsid': 51, 'name': 'Virginia'} |
 | footprintId | int | The unique First Street identifier that links to the largest building footprint on the property from which the property's flood risk stats are calculated. | 5 |
-| elevation | int | The lowest elevation point of the building footprint (in centimeters using the NAVD88 datum) for the largest footprint on the property. If no footprint exists, the elevation at the centroid of the parcel is used. | 0 |
-| fema | dict | The property's FEMA zone(s) as a [FemaSummary] including the zone ID and name. |  |
-| distance | int | The rounded distance in meters between the given lat/lng to the centroid of the property. Returns 0 if lookup was by FSID. | 0 |
+| elevation | int | The lowest elevation point of the building footprint (in centimeters using the NAVD88 datum) for the largest footprint on the property. If no footprint exists, the elevation at the centroid of the parcel is used. | 56 |
+| fema | string | The property's FEMA zone(s) as a [FemaSummary] including the zone ID and name. | AE |
 | geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the property. | See [Geometry] |
 
 ### LocationDetailNeighborhood Object
