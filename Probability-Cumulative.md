@@ -27,7 +27,7 @@ python -m firststreet -p probability.get_cumulative -s 190836953;392804911
 
 #### Call probability.get_cumulative on a file of SearchItems
 ```bash
-python -m firststreet -p probability.get_cumulative -s sample.txt
+python -m firststreet -p probability.get_cumulative -s sample_property.txt
 ```
 
 ## Example (Python File):
@@ -41,7 +41,7 @@ fs = firststreet.FirstStreet("api-key")
 probability_cumulative = fs.probability.get_cumulative(search_items=[190836953, 193139123])
 
 # Call probability.get_cumulative on a file of SearchItems
-probability_cumulative = fs.probability.get_cumulative(search_items="sample.txt", csv=True)
+probability_cumulative = fs.probability.get_cumulative(search_items="sample_property.txt", csv=True)
 ```
 
 ## Probability Cumulative Objects
