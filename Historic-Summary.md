@@ -22,12 +22,28 @@ This method returns an array of `HistoricSummary` product for the given IDs. Opt
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call historic.get_summary on a list of FSIDs
 ```bash
-# Call historic.get_summary on a list with 2 FSIDs
-python -m firststreet -p historic.get_summary -i 190836953;193139123 -l property
+python -m firststreet -p historic.get_summary -s 511447411;511447412;511447413 -l property
 
-# Call historic.get_summary on a file of SearchItems
-python -m firststreet -p historic.get_summary -f sample.txt -l property
+python -m firststreet -p historic.get_summary -s 540225;7924;631054 -l neighborhood
+
+python -m firststreet -p historic.get_summary -s 1982200;1935265;3958002 -l city
+
+python -m firststreet -p historic.get_summary -s 50156;50158;43935 -l zcta
+
+python -m firststreet -p historic.get_summary -s 19153004900;39061007100;39153531702 -l tract
+
+python -m firststreet -p historic.get_summary -s 19163;19047;39027 -l county
+
+python -m firststreet -p historic.get_summary -s 1901;3903;3915 -l cd
+
+python -m firststreet -p historic.get_summary -s 19;39 -l state
+```
+
+#### Call historic.get_summary on a file of SearchItems
+```bash
+python -m firststreet -p historic.get_summary -s sample.txt -l property
 ```
 
 ## Example (Python File):
@@ -37,11 +53,18 @@ python -m firststreet -p historic.get_summary -f sample.txt -l property
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call historic.get_events_by_location on a list with 2 property FSIDs
-historic_event = fs.historic.get_summary([19, 31], location_type="state", csv=True)
+# Call historic.get_summary on a list of FSIDs
+historic_count = fs.historic.get_summary(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+historic_count = fs.historic.get_summary(search_items=[540225, 7924, 631054], location_type="neighborhood", csv=True)
+historic_count = fs.historic.get_summary(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
+historic_count = fs.historic.get_summary(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
+historic_count = fs.historic.get_summary(search_items=[19153004900, 39061007100, 39153531702], historic_type="tract", csv=True)
+historic_count = fs.historic.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
+historic_count = fs.historic.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
+historic_count = fs.historic.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
-# Call historic.get_events_by_location on a file of SearchItems
-historic_event = fs.historic.get_summary("sample.txt", csv=True)
+# Call historic.get_summary on a file of SearchItems
+historic_count = fs.historic.get_summary(search_items="sample.txt", location_type="property", csv=True)
 ```
 
 ## Historic Event Objects
