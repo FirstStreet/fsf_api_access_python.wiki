@@ -20,12 +20,14 @@ This method returns an array of `AdaptationDetail` product for the given **adapt
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call adaptation.get_detail on a list with 2 FSIDs
 ```bash
-# Call adaptation.get_detail on a list with 2 FSIDs
-python -m firststreet -p adaptation.get_detail -i 10;12
+python -m firststreet -p adaptation.get_detail -s 10;12
+```
 
-# Call adaptation.get_detail on a file of SearchItems
-python -m firststreet -p adaptation.get_detail -f sample.txt
+#### Call adaptation.get_detail on a file of SearchItems
+```bash
+python -m firststreet -p adaptation.get_detail -s sample.txt
 ```
 
 ## Example (Python File):
@@ -36,10 +38,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call adaptation.get_detail on a list with 2 property FSIDs
-adaptation_detail = fs.adaptation.get_detail([10, 12], csv=True)
+adaptation_detail = fs.adaptation.get_detail(search_items=[10, 12], csv=True)
 
 # Call adaptation.get_detail on a file of SearchItems
-adaptation_detail = fs.adaptation.get_detail("sample.txt", csv=True)
+adaptation_detail = fs.adaptation.get_detail(search_items="sample.txt", csv=True)
 ```
 
 ## Adaptation Detail Objects
