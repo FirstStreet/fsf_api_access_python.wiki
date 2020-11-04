@@ -25,19 +25,12 @@ This method returns an array of `HistoricSummary` product for the given IDs. Opt
 #### Call historic.get_summary on a list of FSIDs
 ```bash
 python -m firststreet -p historic.get_summary -s 511447411;511447412;511447413 -l property
-
 python -m firststreet -p historic.get_summary -s 540225;7924;631054 -l neighborhood
-
 python -m firststreet -p historic.get_summary -s 1982200;1935265;3958002 -l city
-
 python -m firststreet -p historic.get_summary -s 50156;50158;43935 -l zcta
-
 python -m firststreet -p historic.get_summary -s 19153004900;39061007100;39153531702 -l tract
-
 python -m firststreet -p historic.get_summary -s 19163;19047;39027 -l county
-
 python -m firststreet -p historic.get_summary -s 1901;3903;3915 -l cd
-
 python -m firststreet -p historic.get_summary -s 19;39 -l state
 ```
 
@@ -45,6 +38,12 @@ python -m firststreet -p historic.get_summary -s 19;39 -l state
 ```bash
 python -m firststreet -p historic.get_summary -s sample_property.txt -l property
 python -m firststreet -p historic.get_summary -s sample_neighborhood.txt -l neighborhood
+python -m firststreet -p historic.get_summary -s sample_city.txt -l city
+python -m firststreet -p historic.get_summary -s sample_zcta.txt -l zcta
+python -m firststreet -p historic.get_summary -s sample_tract.txt -l tract
+python -m firststreet -p historic.get_summary -s sample_county.txt -l county
+python -m firststreet -p historic.get_summary -s sample_cd.txt -l cd
+python -m firststreet -p historic.get_summary -s sample_state.txt -l state
 ```
 
 ## Example (Python File):
@@ -55,17 +54,24 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call historic.get_summary on a list of FSIDs
-historic_count = fs.historic.get_summary(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
-historic_count = fs.historic.get_summary(search_items=[540225, 7924, 631054], location_type="neighborhood", csv=True)
-historic_count = fs.historic.get_summary(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
-historic_count = fs.historic.get_summary(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
-historic_count = fs.historic.get_summary(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
-historic_count = fs.historic.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
-historic_count = fs.historic.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
-historic_count = fs.historic.get_summary(search_items=[19, 39], location_type="state", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[540225, 631054], location_type="neighborhood", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[1982200, 3958002], location_type="city", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[540225, 43935], location_type="zcta", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[19153004900, 39153531702], location_type="tract", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[19163, 39027], location_type="county", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[1901, 3915], location_type="cd", csv=True)
+historic_summary = fs.historic.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
 # Call historic.get_summary on a file of SearchItems
-historic_count = fs.historic.get_summary(search_items="sample.txt", location_type="property", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_city.txt", location_type="city", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_tract.txt", location_type="tract", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_county.txt", location_type="county", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
+historic_summary = fs.historic.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Historic Event Objects
@@ -73,6 +79,7 @@ historic_count = fs.historic.get_summary(search_items="sample.txt", location_typ
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | event | Array[dict] | The information associated with the event(s) as an array of dictionary for event(s) where the area of the model simulation of the historic event overlaps any area of the location. This includes event ID (unique First Street ID assigned to all modeled historic events), type, name and flood impact to the location. Impact includes the depth of flooding (in centimeters) to the building footprint for property searches or the total count of affected properties broken down by depth bin for other location types. Available depth bins begin at 5-10cm of flooding (displayed as "5") and are provided in 5 cm increments up to 120-125cm of flooding (displayed as "120"). Everything with greater than 125cm of flooding is bulked together at 125. | See below |
 
 ### Historic Summary (Property Location Type)
