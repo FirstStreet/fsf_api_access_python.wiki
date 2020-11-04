@@ -25,7 +25,7 @@ python -m firststreet -p probability.get_count_summary -s 190836953;392804911
 
 #### Call probability.get_count_summary on a file of SearchItems
 ```bash
-python -m firststreet -p probability.get_count_summary -s sample.txt
+python -m firststreet -p probability.get_count_summary -s sample_property.txt
 ```
 
 ## Example (Python File):
@@ -39,7 +39,7 @@ fs = firststreet.FirstStreet("api-key")
 probability_count_summary = fs.probability.get_count_summary(search_items=[190836953, 193139123])
 
 # Call probability.get_count_summary on a file of SearchItems
-probability_count_summary = fs.probability.get_count_summary(search_items="sample.txt", csv=True)
+probability_count_summary = fs.probability.get_count_summary(search_items="sample_property.txt", csv=True)
 ```
 ## Probability Count-Summary Objects
 ### ProbabilityCountSummary Object
