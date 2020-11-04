@@ -28,9 +28,9 @@ This method returns an array of `Probability Depth Tile` product for the given c
 ## Example (Command Line):
 #### Call tile.get_probability_depth on a list with 2 coordinates
 ```bash
-python -m firststreet -p tile.get_probability_depth -s (10,942,1715);(12,942,1715) -y 2020 -rp 5
-python -m firststreet -p tile.get_probability_depth -s (10,942,1715);(12,942,1715) -y 2035 -rp 20
-python -m firststreet -p tile.get_probability_depth -s (10,942,1715);(12,942,1715) -y 2050 -rp 500
+python -m firststreet -p tile.get_probability_depth -s (12,932,1715);(12,942,1715) -y 2020 -rp 5
+python -m firststreet -p tile.get_probability_depth -s (12,932,1715);(12,942,1715) -y 2035 -rp 20
+python -m firststreet -p tile.get_probability_depth -s (12,932,1715);(12,942,1715) -y 2050 -rp 500
 ```
 
 ## Example (Python File):
@@ -41,9 +41,9 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call tile.get_probability_depth on a list with 1 county FSID
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(10,942,1715), (12,942,1715)], year=2020, return_period=5)
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(10,942,1715), (12,942,1715)], year=2035, return_period=20)
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(10,942,1715), (12,942,1715)], year=2050, return_period=500)
+tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2020, return_period=5)
+tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2035, return_period=20)
+tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2050, return_period=500)
 
 # Call tile.get_probability_depth on a file of SearchItems
 tile_probability_depth = fs.tile.get_probability_depth("sample.txt", csv=True)
