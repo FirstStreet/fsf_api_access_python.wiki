@@ -43,7 +43,8 @@ python -m firststreet -p historic.get_summary -s 19;39 -l state
 
 #### Call historic.get_summary on a file of SearchItems
 ```bash
-python -m firststreet -p historic.get_summary -s sample.txt -l property
+python -m firststreet -p historic.get_summary -s sample_property.txt -l property
+python -m firststreet -p historic.get_summary -s sample_neighborhood.txt -l neighborhood
 ```
 
 ## Example (Python File):
@@ -58,7 +59,7 @@ historic_count = fs.historic.get_summary(search_items=[511447411, 511447412, 511
 historic_count = fs.historic.get_summary(search_items=[540225, 7924, 631054], location_type="neighborhood", csv=True)
 historic_count = fs.historic.get_summary(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
 historic_count = fs.historic.get_summary(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
-historic_count = fs.historic.get_summary(search_items=[19153004900, 39061007100, 39153531702], historic_type="tract", csv=True)
+historic_count = fs.historic.get_summary(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
 historic_count = fs.historic.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
 historic_count = fs.historic.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
 historic_count = fs.historic.get_summary(search_items=[19, 39], location_type="state", csv=True)
