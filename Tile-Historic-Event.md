@@ -24,9 +24,16 @@ This method returns an array of `Historic Event Tile` product for the given coor
 * **output_dir:** `string`, location to output the created image (if `image` is True).
 
 ## Example (Command Line):
+#### Call tile.get_historic_event on a list with 2 coordinates
 ```bash
-# Call tile.get_historic_event on a list with 2 coordinates
-python -m firststreet -p tile.get_historic_event -i (12,942,1715) -event_id 14
+python -m firststreet -p tile.get_historic_event -s (12,932,1715);(12,942,1715) -eid 10
+python -m firststreet -p tile.get_historic_event -s (12,932,1715);(12,942,1715) -eid 14
+```
+
+#### Call tile.get_historic_event on a list with 2 coordinates
+```bash
+python -m firststreet -p tile.get_historic_event -s sample_coordinate.txt -eid 10
+python -m firststreet -p tile.get_historic_event -s sample_coordinate.txt -eid 14
 ```
 
 ## Example (Python File):
@@ -37,10 +44,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call tile.get_historic_event on a list with 1 county FSID
-tile_probability_depth = fs.tile.get_historic_event(coordinate=[(10,942,1715), (12,942,1715)], event_id=10)
+tile_probability_depth = fs.tile.get_historic_event(coordinate=[(12,932,1715), (12,942,1715)], event_id=10)
 
 # Call tile.get_historic_event on a file of SearchItems
-tile_probability_depth = fs.tile.get_historic_event("sample.txt", csv=True)
+tile_probability_depth = fs.tile.get_historic_event("sample_coordinates.txt", csv=True)
 ```
 
 ## Tile Historic Event Objects
