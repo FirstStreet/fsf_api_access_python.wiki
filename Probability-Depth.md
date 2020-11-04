@@ -31,7 +31,7 @@ python -m firststreet -p probability.get_depth -s 190836953;193139123
 
 #### Call probability.get_depth on a file of SearchItems
 ```bash
-python -m firststreet -p probability.get_depth -s sample.txt
+python -m firststreet -p probability.get_depth -s sample_property.txt
 ```
 
 ## Example (Python File):
