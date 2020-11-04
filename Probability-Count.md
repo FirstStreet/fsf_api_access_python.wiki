@@ -25,23 +25,24 @@ This method returns an array of `ProbabilityCount` product for the given IDs. Al
 #### Call probability.get_count on a list of FSIDs
 ```bash
 python -m firststreet -p probability.get_count -s 7924;631054 -l neighborhood
-
 python -m firststreet -p probability.get_count -s 1935265;3958002 -l city
-
 python -m firststreet -p probability.get_count -s 50158;43935 -l zcta
-
 python -m firststreet -p probability.get_count -s 39061007100;39153531702 -l tract
-
 python -m firststreet -p probability.get_count -s 19047;39027 -l county
-
 python -m firststreet -p probability.get_count -s 3903;3915 -l cd
-
 python -m firststreet -p probability.get_count -s 19;39 -l state
 ```
 
 #### Call probability.get_count on a file of SearchItems
 ```bash
-python -m firststreet -p probability.get_count -s sample.txt -l state
+python -m firststreet -p probability.get_count -s sample_property.txt -l property
+python -m firststreet -p probability.get_count -s sample_neighborhood.txt -l neighborhood
+python -m firststreet -p probability.get_count -s sample_city.txt -l city
+python -m firststreet -p probability.get_count -s sample_zcta.txt -l zcta
+python -m firststreet -p probability.get_count -s sample_tract.txt -l tract
+python -m firststreet -p probability.get_count -s sample_county.txt -l county
+python -m firststreet -p probability.get_count -s sample_cd.txt -l cd
+python -m firststreet -p probability.get_count -s sample_state.txt -l state
 ```
 
 ## Example (Python File):
@@ -61,7 +62,13 @@ probability_count = fs.probability.get_count(search_items=[3903, 3915], location
 probability_count = fs.probability.get_count(search_items=[19, 39], location_type="state", csv=True)
 
 # Call probability.get_count on a file of SearchItems
-probability_count = fs.probability.get_count(search_items="sample.txt", location_type="property", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_city.txt", location_type="city", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_tract.txt", location_type="tract", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_county.txt", location_type="county", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_cd.txt", location_type="cd", csv=True)
+probability_count = fs.probability.get_count(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Probability Count Objects
