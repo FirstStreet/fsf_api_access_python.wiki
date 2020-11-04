@@ -26,25 +26,25 @@ This method returns an array of `LocationSummary` product for the given IDs and 
 #### Call location.get_summary on a list of FSIDs
 ```bash
 python -m firststreet -p location.get_summary -s 511447411;511447412;511447413 -l property
-
 python -m firststreet -p location.get_summary -s 7924;631054 -l neighborhood
-
 python -m firststreet -p location.get_summary -s 1935265;3958002 -l city
-
 python -m firststreet -p location.get_summary -s 50158;43935 -l zcta
-
 python -m firststreet -p location.get_summary -s 39061007100;39153531702 -l tract
-
 python -m firststreet -p location.get_summary -s 19047;39027 -l county
-
 python -m firststreet -p location.get_summary -s 3903;3915 -l cd
-
 python -m firststreet -p location.get_summary -s 19;39 -l state
 ```
 
 #### Call location.get_summary on a file of SearchItems
 ```bash
-python -m firststreet -p location.get_summary -s sample.txt -l property
+python -m firststreet -p location.get_summary -s sample_property.txt -l property
+python -m firststreet -p location.get_summary -s sample_neighborhood.txt -l neighborhood
+python -m firststreet -p location.get_summary -s sample_city.txt -l city
+python -m firststreet -p location.get_summary -s sample_zcta.txt -l zcta
+python -m firststreet -p location.get_summary -s sample_tract.txt -l tract
+python -m firststreet -p location.get_summary -s sample_county.txt -l county
+python -m firststreet -p location.get_summary -s sample_cd.txt -l cd
+python -m firststreet -p location.get_summary -s sample_state.txt -l state
 ```
 
 ## Example (Python File):
@@ -65,7 +65,14 @@ location_summary = fs.location.get_summary(search_items=[3903, 3915], location_t
 location_summary = fs.location.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
 # Call location.get_summary on a file of SearchItems
-location_summary = fs.location.get_summary(search_items="sample.txt", location_type="property", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_city.txt", location_type="city", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_tract.txt", location_type="tract", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_county.txt", location_type="county", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
+location_summary = fs.location.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Location Summary Objects
