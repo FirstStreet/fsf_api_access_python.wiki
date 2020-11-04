@@ -20,11 +20,13 @@ This method returns an array of `ProbabilityCumulative` product for the given **
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
+#### Call probability.get_cumulative on a list with 2 FSIDs
 ```bash
-# Call probability.get_cumulative on a list with 2 FSIDs
 python -m firststreet -p probability.get_cumulative -s 190836953;392804911
+```
 
-# Call probability.get_cumulative on a file of SearchItems
+#### Call probability.get_cumulative on a file of SearchItems
+```bash
 python -m firststreet -p probability.get_cumulative -s sample.txt
 ```
 
