@@ -41,17 +41,11 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
 - `[-v/--version VERSION]`: [OPTIONAL] The version of the API to call. Defaults to the current version.
 
     Example: ```-v v1```
-    
-- `[-s/--search_items SEARCH_ITEMS]`: [OPTIONAL] The Search Items to search for with the product. 
 
-    **NOTE** The search_item list must be separated with a semicolon (;) instead of a comma
+- `[-log/--log LOG]`: [OPTIONAL] To log info output to the console or not. Defaults to True
 
-    Example: ```-s 541114211;541229206```
-    
-- `[-l/--location_type LOCATION_TYPE]`: [OPTIONAL] The lookup location type (property, neighborhood, city, zcta, tract, county, cd, state)
+    Example: ```-l False```
 
-    Example: ```-l property```
-    
 - `[-connection_limit/--connection_limit CONNECTION_LIMIT]`: [OPTIONAL] The max number of concurrent connections to make to the API at the same time. This is does not affect the number of FSIDs that can be pulled. Defaults to 100 connections
 
     Example: ```-connection_limit 20000```
@@ -63,19 +57,29 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
 - `[-rate_period/--rate_period RATE_PERIOD]`: [OPTIONAL] The period of time for the rate limit. Defaults to 1 second
 
     Example: ```-rate_period 20```
-    
-- `[-log/--log LOG]`: [OPTIONAL] To log info output to the console or not. Defaults to True
+ 
+- `[-o/--output_dir OUTPUT_DIR]`: [OPTIONAL] The location to output the generated CSV or image. Defaults to `output_data` in the working directory.
 
-    Example: ```-l False```
+    Example: ```-o new_output_location```
     
-- `[-year/--year YEAR]`: [OPTIONAL] The year to use for the `Probability Depth Tile` product
+- `[-s/--search_items SEARCH_ITEMS]`: [OPTIONAL] The Search Items to search for with the product. 
 
-    Example: ```-year 2050```
+    **NOTE** The search_item list must be separated with a semicolon (;) instead of a comma
+
+    Example: ```-s 541114211;541229206```
     
-- `[-return_period/--return_period RETURN_PERIOD]`: [OPTIONAL] The return period to use for the `Probability Depth Tile` product
+- `[-l/--location_type LOCATION_TYPE]`: [OPTIONAL] The lookup location type (property, neighborhood, city, zcta, tract, county, cd, state)
 
-    Example: ```-return_period 500```
+    Example: ```-l property```
     
-- `[-event_id/--event_id EVENT_ID]`: [OPTIONAL] The event id to use for the `Historic Event Tile` product
+- `[-y/--year YEAR]`: [OPTIONAL] The year to use for the `Probability Depth Tile` product
 
-    Example: ```-event_id 3```
+    Example: ```-y 2050```
+    
+- `[-rp/--return_period RETURN_PERIOD]`: [OPTIONAL] The return period to use for the `Probability Depth Tile` product
+
+    Example: ```-rp 500```
+    
+- `[-eid/--event_id EVENT_ID]`: [OPTIONAL] The event id to use for the `Historic Event Tile` product
+
+    Example: ```-eid 3```
