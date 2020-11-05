@@ -94,7 +94,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | footprintId | int | The unique First Street identifier that links to the largest building footprint on the property from which the property's flood risk stats are calculated. | 5 |
 | elevation | int | The lowest elevation point of the building footprint (in centimeters using the NAVD88 datum) for the largest footprint on the property. If no footprint exists, the elevation at the centroid of the parcel is used. | 56 |
 | fema | string | The property's FEMA zone(s) as a [FemaSummary] including the zone ID and name. | AE |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the property. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the property. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailNeighborhood Object
 | Key | Type | Description | Example |
@@ -106,7 +106,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | subtype | string | The neighborhood's subtype code. | N |
 | county | Array[dict] | The neighborhood's county as a dictionary object including the county FSID and name. | [{'fsid': 39099, 'name': 'Mahoning County'}] |
 | state | dict | The neighborhood's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the neighborhood. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the neighborhood. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailCity Object
 | Key | Type | Description | Example |
@@ -119,7 +119,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | neighborhood | Array[dict] | The neighborhood(s) the city is associated with as an array of dictionary object information including each associated neighborhood's name and FSID. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | [{'fsid': 24829, 'name': 'North Newport News'}, {'fsid': 192828, 'name': 'Lees Mill'}, {'fsid': 192880, 'name': 'Warwick Landing'}, {'fsid': 585151, 'name': 'Merrie Oaks'}] |
 | county | dict | The city's county as a dictionary object including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
 | state | dict | The city's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the city. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailZcta Object
 | Key | Type | Description | Example |
@@ -130,7 +130,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | county | Array[dict] | The zcta's county as an array of dict including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
 | city | Array[dict] | The city or cities the zcta is associated with as an array of dict information including each associated city's name and FSID. | [{'fsid': 3923618, 'name': 'Eastlake'}, {'fsid': 3941398, 'name': 'Lakeline'}, {'fsid': 3976834, 'name': 'Timberlake'}, {'fsid': 3985036, 'name': 'Wickliffe'}, {'fsid': 3985484, 'name': 'Willoughby'}, {'fsid': 3985638, 'name': 'Willowick'}] |
 | state | dict | The city's state as a dict including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the zipcode. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the zipcode. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailTract Object
 | Key | Type | Description | Example |
@@ -140,7 +140,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 39119912800 |
 | county | dict | The tract's county as a dictionary object including the county FSID and name. | {'fsid': 39119, 'name': 'Muskingum County'} |
 | state | dict | The city's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the tract. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the tract. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailCounty Object
 | Key | Type | Description | Example |
@@ -154,7 +154,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | zcta | Array[dict] | The county's ZIP code tabulation area(s) (ZCTA) provided by the Census Bureau as a dictionary object including the zcta(s) FSID and name. | [{'fsid': 68636, 'name': '68636'}, {'fsid': 68720, 'name': '68720'}, ...] |
 | cd | Array[dict] | The congressional district(s) the county is associated with as an array of dictionary object] information including each associated cd's name and FSID. | [{'fsid': 3103, 'name': 'Nebraska Congressional District 3'}] |
 | state | dict | The county's state as a dictionary object including the state FSID and name. | {'fsid': 31, 'name': 'Nebraska'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the city. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the city. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailCd Object
 | Key | Type | Description | Example |
@@ -165,7 +165,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | congress | int | Denotes the session of congress from which the boundary was drawn. | 116 |
 | county | Array[dict] | The county or counties the congressional district is associated with as an array of dictionary object information including each associated county's name and FSID. | [{'fsid': 39003, 'name': 'Allen County'}, {'fsid': 39011, 'name': 'Auglaize County'}, ...] |
 | state | dict | The congressional district's state as a dictionary object including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the congressional district. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the congressional district. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### LocationDetailState Object
 | Key | Type | Description | Example |
@@ -174,4 +174,4 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the state | Iowa |
 | fips | int | The Federal Information Processing Standards code for the state. | 19 |
-| geometry | Geometry | A collection of nodes as a [Geometry] that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the state. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the city.A collection of nodes as a [Geometry] that represents geographical information for the state. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
