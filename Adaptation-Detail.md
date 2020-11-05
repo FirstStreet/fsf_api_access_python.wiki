@@ -56,7 +56,7 @@ adaptation_detail = fs.adaptation.get_detail(search_items="sample_adaptation.txt
 | conveyance | boolean | Applicable for structures that convey certain amounts of water during pluvial and fluvial events. Adaptation structures with conveyance are incorporated into the model without completely removing flooding from within the area served. | true |
 | returnPeriod | int | The flooding event that the adaptation can withstand. For example, a 1 in 100 flood. | 100 |
 | serving | dict | Count of locations that the adaptation project is serving as an array of dict, broken down by location type. | See below |
-| geometry | Geometry | A collection of nodes a [Geometry] that represents geographical information for area served by the adaptation project. | See [Geometry] |
+| geometry | Geometry | A collection of nodes a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for area served by the adaptation project. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### Adaptation Serving
 | Key | Type | Description | Example |
