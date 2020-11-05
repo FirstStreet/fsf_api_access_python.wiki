@@ -9,7 +9,7 @@
     * [Python File](https://github.com/FirstStreet/fsf_api_access_python/wiki/Running-the-Library-Through-the-a-Python-File)
 
   * **Products**    
-    * [Location Types](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Types)
+    * [Location Information](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Information)
     * [**Search Items**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Search-Items)
     * [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry)
     * [CSV Files](https://github.com/FirstStreet/fsf_api_access_python/wiki/CSV-Files)
