@@ -56,7 +56,7 @@ historic_event = fs.historic.get_event("sample_property.txt", csv=True)
 | returnPeriod | int | The estimated recurrence interval of the event, or the inverse of the annual likelihood. For example a 1 in 500 annual likelihood event. | 100 |
 | type | string | Categorization of event type (hurricane, fluvial, nor'easter, or tropical storm). | hurricane |
 | properties | dict | Historic Event Properties | See below |
-| geometry | Geometry | A collection of nodes a [Geometry] that represents geographical information for area that was included within the historic model simulation. | See [Geometry] |
+| geometry | Geometry | A collection of nodes a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for area that was included within the historic model simulation. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
 
 ### Historic Event Properties
 Flood depth is calculated at the lowest elevation of the building footprint (largest if more than 1 exists, or property centroid where footprint does not exist).
