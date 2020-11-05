@@ -2,7 +2,7 @@
 
 ```python
 tile.get_probability_depth(
-    coordinate, 
+    search_items, 
     year,
     return_period,
     image=False,
@@ -19,7 +19,7 @@ This method returns an array of `Probability Depth Tile` product for the given c
 (More information on the Tile Probability Depth product can be found on the [Tile Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-probability-depth))
 
 ## Arguments:
-* **coordinate:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve NFIP details for.
 * **year:** `int`, the year of annual risk (2020, 2035, or 2050) to retrieve the tile for.
 * **return_period:** `int`, the return period (500, 100, 20, 5, or 2 years) to retrieve the tile for.
 * **image:** `bool`, whether to create an image for the retrieved data.
@@ -48,14 +48,14 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call tile.get_probability_depth on a list with 2 coordinates
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2020, return_period=5)
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2035, return_period=20)
-tile_probability_depth = fs.tile.get_probability_depth(coordinate=[(12,932,1715), (12,942,1715)], year=2050, return_period=500)
+tile_probability_depth = fs.tile.get_probability_depth(search_items=[(12,932,1715), (12,942,1715)], year=2020, return_period=5)
+tile_probability_depth = fs.tile.get_probability_depth(search_items=[(12,932,1715), (12,942,1715)], year=2035, return_period=20)
+tile_probability_depth = fs.tile.get_probability_depth(search_items=[(12,932,1715), (12,942,1715)], year=2050, return_period=500)
 
 # Call tile.get_probability_depth on a file of SearchItems
-tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2020, return_period=5, csv=True)
-tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2035, return_period=20, csv=True)
-tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2050, return_period=500, csv=True)
+tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2020, return_period=5, image=True)
+tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2035, return_period=20, image=True)
+tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", year=2050, return_period=500, image=True)
 ```
 
 ## Tile Probability Depth Objects
