@@ -6,8 +6,10 @@
     * [Command Line](https://github.com/FirstStreet/fsf_api_access_python/wiki/Running-the-Library-Through-the-Command-Line)
     * [Python File](https://github.com/FirstStreet/fsf_api_access_python/wiki/Running-the-Library-Through-the-a-Python-File)
   * **Products**    
-    
+    * [**Location Types**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Types)
     * [**Search Items**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Search-Items)
+    * [**Geometry**](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry)
+    * [**CSV Files**](https://github.com/FirstStreet/fsf_api_access_python/wiki/CSV-Files)
 
     ### **Location**
     * [Summary](https://github.com/FirstStreet/fsf_api_access_python/wiki/Location-Summary)
