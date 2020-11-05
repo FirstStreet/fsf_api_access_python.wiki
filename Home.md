@@ -1,4 +1,4 @@
-Welcome to the wiki for the `fsf_api_access_python` Library.
+Welcome to the wiki for the `fsf_api_access_python` library.
 
 All information on this library can be found in this wiki. To navigate, select one of the links below or on the sidebar.
 
