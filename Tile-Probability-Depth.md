@@ -12,7 +12,7 @@ tile.get_probability_depth(
 
 Provides a 256x256 map tile that represents flood inundation with 5 depth thresholds (1-15cm (0-6in), 16-30cm (6-12in), 31-61cm (12-24in), 62- 91cm (24-36in), 92+cm (36+in)).
 
-In addition to a zoom level and x,y coordinates based on the Mercator projection, this API requires a return period (500, 100, 20, 5, or 2 years), year of annual risk (2020, 2035, or 2050).
+In addition to a zoom level and x,y coordinates based on the Mercator projection, this API requires a return period (500, 100, 20, 5, or 2 years), year of annual risk (2020, 2035, or 2050).https://developers.google.com/maps/documentation/javascript/coordinates
 
 This method returns an array of `Probability Depth Tile` product for the given coordinates, and optionally creates an image file.
 
