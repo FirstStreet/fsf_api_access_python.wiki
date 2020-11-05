@@ -63,6 +63,7 @@ tile_probability_depth = fs.tile.get_probability_depth("sample_coordinate.txt", 
 | Key | Type | Description | Example |
 |-|-|-|-|
 | coordinate | tuple | A zoom, X, Y coordinate, with the X and Y value based on the Mercator Projection | (10,942,1715) |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | year | int | Year of annual risk - 2020, 2035, 2050 | 2050 |
 | returnPeriod | int | Return period - 500, 100, 20, 5, or 2 | 100 |
 | image | bytes | The tile image in raw bytes | b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x01\x00... |
