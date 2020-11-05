@@ -27,7 +27,7 @@ python -m firststreet -p adaptation.get_detail -s 10;12
 
 #### Call adaptation.get_detail on a file of SearchItems
 ```bash
-python -m firststreet -p adaptation.get_detail -s sample.txt
+python -m firststreet -p adaptation.get_detail -s sample_adaptation.txt
 ```
 
 ## Example (Python File):
@@ -41,7 +41,7 @@ fs = firststreet.FirstStreet("api-key")
 adaptation_detail = fs.adaptation.get_detail(search_items=[10, 12], csv=True)
 
 # Call adaptation.get_detail on a file of SearchItems
-adaptation_detail = fs.adaptation.get_detail(search_items="sample.txt", csv=True)
+adaptation_detail = fs.adaptation.get_detail(search_items="sample_adaptation.txt", csv=True)
 ```
 
 ## Adaptation Detail Objects
@@ -49,6 +49,7 @@ adaptation_detail = fs.adaptation.get_detail(search_items="sample.txt", csv=True
 | Key | Type | Description | Example |
 |-|-|-|-|
 | adaptationId | int | A unique First Street identifier assigned to each adaptation project | 23456 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the adaptation project | Pawcatuck River - Pawcatuck, CT |
 | type | Array[string] | The type(s) categorization of the adaptation project from 40 categories (see Adaptation Type Dictionary) inclusive of grey and green adaptation projects. | ['Dam', 'Levee', 'Seawall'] |
 | scenario | Array[string] | The type(s) of flooding the adaptation project protects against (pluvial, fluvial or tidal). | ['Pluvial', 'Tidal'] |
