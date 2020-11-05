@@ -55,5 +55,6 @@ tile_probability_depth = fs.tile.get_historic_event(search_items="sample_coordin
 | Key | Type | Description | Example |
 |-|-|-|-|
 | coordinate | tuple | A zoom, X, Y coordinate, with the X and Y value based on the Mercator Projection | (10,942,1715) |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | event_id | int | The provided event ID | 10 |
 | image | bytes | The tile image in raw bytes | b'\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR\x00\x00\x01\x00... |
