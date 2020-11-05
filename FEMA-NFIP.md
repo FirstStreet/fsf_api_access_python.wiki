@@ -25,18 +25,17 @@ This method returns an array of `FemaNfip` product for the given IDs and locatio
 #### Call fema.get_nfip on a list of FSIDs
 ```bash
 python -m firststreet -p fema.get_nfip -s 50156;50158;43935 -l zcta
-
 python -m firststreet -p fema.get_nfip -s 19153004900;39061007100;39153531702 -l tract
-
 python -m firststreet -p fema.get_nfip -s 19163;19047;39027 -l county
-
 python -m firststreet -p fema.get_nfip -s 19;39 -l state
 ```
 
 #### Call fema.get_nfip on a file of SearchItems
 ```bash
-python -m firststreet -p fema.get_nfip -s sample_property.txt -l property
-python -m firststreet -p fema.get_nfip -s sample_neighborhood.txt -l neighborhood
+python -m firststreet -p fema.get_nfip -s sample_zcta.txt -l zcta
+python -m firststreet -p fema.get_nfip -s sample_tract.txt -l tract
+python -m firststreet -p fema.get_nfip -s sample_county.txt -l county
+python -m firststreet -p fema.get_nfip -s sample_state.txt -l state
 ```
 
 ## Example (Python File):
@@ -57,7 +56,10 @@ fema_nfip = fs.fema.get_nfip(search_items=[19163, 19047, 39027], location_type="
 fema_nfip = fs.fema.get_nfip(search_items=[19, 39], location_type="state", csv=True)
 
 # Call fema.get_nfip on a file of SearchItems
-fema_nfip = fs.fema.get_nfip(search_items="sample.txt", location_type="property", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items="sample_tract.txt", location_type="tract", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items="sample_county.txt", location_type="county", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## FemaNfip Objects
@@ -65,6 +67,7 @@ fema_nfip = fs.fema.get_nfip(search_items="sample.txt", location_type="property"
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | claimCount | int | The total count of entries in the claims dataset for the location. The claims data is sourced from FEMA's release of anonymized claims data in March of 2019. For county and tract queries, the geography is matched to the FIPS code. For ZIP queries, the reported ZIP of the property is used. | 8 |
 | policyCount | int | The total count of National Flood Insurance Program (NFIP) insurance policies for the location from the Federal Emergency Management Agency (FEMA) dataset. | 2 |
 | buildingPaid | int | The total sum cost in US dollars paid on the claims related to buildings. The claims data is sourced from FEMA's release of anonymized claims data in March of 2019. For county and tract queries, the geography is matched to the FIPS code. For ZIP queries, the reported ZIP of the property is used. | 10000 |
