@@ -52,24 +52,24 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call historic.get_events_by_location on a list of FSIDs
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[540225, 7924, 631054], location_type="neighborhood", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[19163, 19047, 39027], location_type="county", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location(search_items=[19, 39], location_type="state", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[511447411, 511447412, 511447413], location_type="property", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[540225, 7924, 631054], location_type="neighborhood", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[19163, 19047, 39027], location_type="county", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[19, 39], location_type="state", csv=True)
 
 # Call historic.get_events_by_location on a file of SearchItems
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_property.txt", location_type="property", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_city.txt", location_type="city", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_zcta.txt", location_type="zcta", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_tract.txt", location_type="tract", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_county.txt", location_type="county", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_cd.txt", location_type="cd", csv=True)
-historic_events_by_location  = fs.historic.get_events_by_location (search_items="sample_state.txt", location_type="state", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_property.txt", location_type="property", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_city.txt", location_type="city", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_tract.txt", location_type="tract", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_county.txt", location_type="county", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_cd.txt", location_type="cd", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Historic Event By Location Output
