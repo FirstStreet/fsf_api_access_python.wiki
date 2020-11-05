@@ -18,7 +18,7 @@ This method returns an array of `Historic Event Tile` product for the given coor
 (More information on the Tile Historic Event product can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-historic-event))
 
 ## Arguments:
-* **coordinate:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event.
+* **search_items:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event.
 * **event_id:** `int`, the event ID to retrieve the tile for.
 * **image:** `bool`, whether to create an image for the retrieved data.
 * **output_dir:** `string`, location to output the created image (if `image` is True).
@@ -44,10 +44,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call tile.get_historic_event on a list with 1 county FSID
-tile_probability_depth = fs.tile.get_historic_event(coordinate=[(12,932,1715), (12,942,1715)], event_id=10)
+tile_probability_depth = fs.tile.get_historic_event(search_items=[(12,932,1715), (12,942,1715)], event_id=10)
 
 # Call tile.get_historic_event on a file of SearchItems
-tile_probability_depth = fs.tile.get_historic_event("sample_coordinates.txt", csv=True)
+tile_probability_depth = fs.tile.get_historic_event(search_items="sample_coordinates.txt", csv=True)
 ```
 
 ## Tile Historic Event Objects
