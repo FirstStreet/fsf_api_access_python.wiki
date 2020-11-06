@@ -4,7 +4,7 @@ All information on this library can be found in this wiki. To navigate, select o
 
 For any questions or concerns, please post a report in the [**Issues**](https://github.com/FirstStreet/fsf_api_access_python/issues) page.
 
-Information on the First Street Foundation API can be found at the [API Documentation](https://docs.firststreet.dev/docs/getting-started)
+More information on the First Street Foundation API can be found at the [API Documentation](https://docs.firststreet.dev/docs/getting-started)
 
 ***
 
