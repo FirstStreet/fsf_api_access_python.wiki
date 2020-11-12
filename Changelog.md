@@ -1,3 +1,10 @@
+### Version 2.2.1. (Nov 12, 2020) CSV formatting bugfix for Location Detail Property
+#### Bugfix:
+- CSV formatting for the Location Detail Property product now produces the correct value for elevation
+
+
+***
+
 ### Version 2.2.0. (Nov 05, 2020) Update the consistency of the parameters with the wiki pages and methods. Minor bugfix
 #### Update Features:
 - All products now use the `search_items` parameter for the primary input of FSIDs, addresses, lat/lng pairs, coordinates, and file names
