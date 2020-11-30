@@ -11,7 +11,7 @@ tile.get_historic_event(
 
 Provides a 256x256 map tile that represents flood inundation with 5 depth thresholds (1-15cm (0-6in), 16-30cm (6-12in), 31-61cm (12-24in), 62- 91cm (24-36in), 92+cm (36+in)) from the historic event.
 
-In addition to a zoom level and x,y coordinates based on the Mercator projection, this API requires an eventId. Max zoom is level 18.
+In addition to a zoom level and x,y coordinates based on the Mercator projection, this API requires an `eventId`. Max zoom is level 18. The map provided [here](https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/) can be used to find the coordinates at a specified zoom level.
 
 This method returns an array of `Historic Event Tile` product for the given coordinates, and optionally creates an image file.
 
