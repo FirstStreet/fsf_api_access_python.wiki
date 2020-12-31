@@ -1,7 +1,7 @@
 ## Adaptation Project Method
 
 ```python
-adaptation.detail(
+adaptation.get_detail(
     search_items, 
     csv=False, 
     output_dir='/output'
