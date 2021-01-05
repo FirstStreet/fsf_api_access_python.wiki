@@ -79,7 +79,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailProperty Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | streetNumber | string | The property's street address number. | 123 |
 | route | string | The property's route or complete street address name. | Water St |
@@ -99,7 +99,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailNeighborhood Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 93099 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 93099 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | city | Array[dict] | The neighborhood's city as a dictionary object including the city FSID and name. | [{'fsid': 3907454, 'name': 'Boardman'}] |
 | name | string | The neighborhood's name. This encompasses macro neighborhoods, neighborhood, sub-neighborhoods and residential districts (e.g. subdivisions and apartment complexes). | 'Golf Land Estates' |
@@ -111,7 +111,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailCity Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3923618 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 3923618 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The city name. | Brooklyn |
 | lsad | int | The legal/statistical area description (LSAD) as provided by the census which describes the particular typology for each geographic entity; that is, whether the entity is a borough, city, town, or township, among others. | 25 |
@@ -124,9 +124,9 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailZcta Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 44095 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 44095 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
-| name | int | The zcta name. | 44095 |
+| name | string | The zcta name. | 44095 |
 | county | Array[dict] | The zcta's county as an array of dict including the county FSID and name. | [{'fsid': 39085, 'name': 'Lake County'}] |
 | city | Array[dict] | The city or cities the zcta is associated with as an array of dict information including each associated city's name and FSID. | [{'fsid': 3923618, 'name': 'Eastlake'}, {'fsid': 3941398, 'name': 'Lakeline'}, {'fsid': 3976834, 'name': 'Timberlake'}, {'fsid': 3985036, 'name': 'Wickliffe'}, {'fsid': 3985484, 'name': 'Willoughby'}, {'fsid': 3985638, 'name': 'Willowick'}] |
 | state | dict | The city's state as a dict including the state FSID and name. | {'fsid': 39, 'name': 'Ohio'} |
@@ -135,7 +135,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailTract Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 39119912800 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 39119912800 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 39119912800 |
 | county | dict | The tract's county as a dictionary object including the county FSID and name. | {'fsid': 39119, 'name': 'Muskingum County'} |
@@ -145,7 +145,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailCounty Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 31003 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 31003 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | fips | int | The Federal Information Processing Standards code which uniquely identified counties and county equivalents, and certain freely associated states. | 31003 |
 | name | string | The county name. | Broome |
@@ -159,7 +159,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailCd Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 3904 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 3904 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | district | string | The name associated with the congressional district. | Ohio Congressional District 4 |
 | congress | int | Denotes the session of congress from which the boundary was drawn. | 116 |
@@ -170,7 +170,7 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 ### LocationDetailState Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
+| fsid | string | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the state | Iowa |
 | fips | int | The Federal Information Processing Standards code for the state. | 19 |
