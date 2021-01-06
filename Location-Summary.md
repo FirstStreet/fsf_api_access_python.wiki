@@ -79,7 +79,7 @@ location_summary = fs.location.get_summary(search_items="sample_state.txt", loca
 ### Location Summary (Property Location Type)
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | str| First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | floodFactor | int | The property's Flood Factor, a numeric integer from 1-10 (where 1 = minimal and 10 = extreme) based on flooding risk to the building footprint. Flood risk is defined as a combination of cumulative risk over 30 years and flood depth. Flood depth is calculated at the lowest elevation of the building footprint (largest if more than 1 exists, or property centroid where footprint does not exist). | 5 |
 | riskDirection | int | The location's risk direction represented in a numeric value based on the change in risk for the location from 2020 to 2050 for the climate model realization of the RCP 4.5 mid emissions scenario.  -1 = decreasing 0 = stationary 1 = increasing | 1 |
@@ -90,7 +90,7 @@ location_summary = fs.location.get_summary(search_items="sample_state.txt", loca
 ### Location Summary (Excluding Property Location Type)
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
+| fsid | str| First Street ID (FSID) is a unique identifier assigned to each location. | 19 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | riskDirection | int | The location's risk direction represented in a numeric value based on the change in risk for the location from 2020 to 2050 for the climate model realization of the RCP 4.5 mid emissions scenario.  -1 = decreasing 0 = stationary 1 = increasing | 1 |
 | historic | int | The total count of modeled historic events that inundated the location. Inundation is defined as having flood depth >0 for property queries or >1 property with >0 flood depth for higher-level locations. Flood depth is calculated at the lowest elevation of the building footprint (largest if more than 1 exists, or property centroid where footprint does not exist). | 5 |
