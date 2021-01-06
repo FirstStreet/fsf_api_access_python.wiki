@@ -52,7 +52,7 @@ probability_depth = fs.probability.get_depth(search_items="sample.txt", csv=True
 ### ProbabilityDepth Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | depth | Array[dict] | The flood depth (in centimeters) for flooding to the building footprint broken down by return period and year of annual risk. The low, mid, high depth is returned as an array of dict within the associated return period and year. Available return periods include 500, 250, 100, 50, 20, 10, 5, and 2 years, returned as an array of dict and are broken down by the following years within the array of dict model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
 
