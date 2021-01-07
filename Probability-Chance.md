@@ -49,7 +49,7 @@ probability_chance = fs.probability.get_chance(search_items="sample_property.txt
 ### ProbabilityChance Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | chance | Array[dict] | The risk likelihood (% probability) for flooding to the building footprint broken down by depth threshold and year of annual risk. The low, mid, high likelihood is returned as [DepthThresholdData] within the associated threshold and year. Available depth thresholds include >0cm, >15cm, and >30cm, returned as [DepthChanceData] and are broken down by the following years within the [DepthChance] model - 2020, 2025, 2030, 2035, 2040, 2045, and 2050. | See below |
 
