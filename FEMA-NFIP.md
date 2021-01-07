@@ -63,7 +63,7 @@ fema_nfip = fs.fema.get_nfip(search_items="sample_state.txt", location_type="sta
 ```
 
 ## FemaNfip Objects
-### LocationDetailProperty Object
+### FemaNfip Object
 | Key | Type | Description | Example |
 |-|-|-|-|
 | fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
