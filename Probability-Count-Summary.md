@@ -45,7 +45,7 @@ probability_count_summary = fs.probability.get_count_summary(search_items="sampl
 ### ProbabilityCountSummary Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | neighborhood | Array[dict] | The count of flooding to a building footprint within the neighborhood broken down by the year of annual risk. The low, mid, high count is returned as a dict within the associated year. Available years within the array of dictionary are 2020 and 2050. | See Location Dictionary Below |
 | city | Array[dict] | The count of flooding to a building footprint within the city broken down by the year of annual risk. The low, mid, high count is returned as a dict within the associated year. Available years within the array of dictionary are 2020 and 2050. | See Location Dictionary Below |
