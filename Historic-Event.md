@@ -48,7 +48,7 @@ historic_event = fs.historic.get_event("sample_property.txt", csv=True)
 ### HistoricEvent Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| eventId | int | A unique First Street identifier assigned to each modeled historic event. | 325 |
+| eventId | str | A unique First Street identifier assigned to each modeled historic event. | 325 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the modeled historic event if it exists. Note: Several were strong pluvial events. | pluvial |
 | month | int | The month of the event. | 5 |
