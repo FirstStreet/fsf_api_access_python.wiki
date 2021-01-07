@@ -48,7 +48,7 @@ adaptation_detail = fs.adaptation.get_detail(search_items="sample_adaptation.txt
 ### AdaptationDetail Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| adaptationId | int | A unique First Street identifier assigned to each adaptation project | 23456 |
+| adaptationId | str | A unique First Street identifier assigned to each adaptation project | 23456 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | name | string | The name of the adaptation project | Pawcatuck River - Pawcatuck, CT |
 | type | Array[string] | The type(s) categorization of the adaptation project from 40 categories (see Adaptation Type Dictionary) inclusive of grey and green adaptation projects. | ['Dam', 'Levee', 'Seawall'] |
