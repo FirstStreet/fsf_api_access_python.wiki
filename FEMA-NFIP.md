@@ -66,7 +66,7 @@ fema_nfip = fs.fema.get_nfip(search_items="sample_state.txt", location_type="sta
 ### FemaNfip Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
+| fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | claimCount | int | The total count of entries in the claims dataset for the location. The claims data is sourced from FEMA's release of anonymized claims data in March of 2019. For county and tract queries, the geography is matched to the FIPS code. For ZIP queries, the reported ZIP of the property is used. | 8 |
 | policyCount | int | The total count of National Flood Insurance Program (NFIP) insurance policies for the location from the Federal Emergency Management Agency (FEMA) dataset. | 2 |
