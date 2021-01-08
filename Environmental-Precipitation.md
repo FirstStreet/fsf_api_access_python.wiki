@@ -48,7 +48,7 @@ environmental_precipitation = fs.environmental.get_precipitation("sample_county.
 ### EnvironmentalPrecipitation Object
 | Key | Type | Description | Example |
 |-|-|-|-|
-| fsid | int | First Street ID (FSID) is a unique identifier assigned to each location. | 450350223646 |
+| fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 450350223646 |
 | projected | Array[dict] | The projections for 2020, 2035, and 2050 as [PrecipProjection] with the low, mid and high countywide average change (using historical precipitation data from 1980-2010 (centered on 1995)) in extreme precipitation event intensity as an array of dictionary based on 3 potential climate model realizations of the RCP 4.5 emissions scenario. | See below |
 
 ### Projected Data
