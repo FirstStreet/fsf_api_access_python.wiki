@@ -1,3 +1,10 @@
+### Version 2.2.2. (January 5th, 2021) Change FSID type to string to handle 32 bit integer overflow issue
+#### Bugfix:
+- Change FSID type to string to handle 32 bit integer overflow issue
+
+
+***
+
 ### Version 2.2.1. (Nov 12, 2020) CSV formatting bugfix for Location Detail Property
 #### Bugfix:
 - CSV formatting for the Location Detail Property product now produces the correct value for elevation
