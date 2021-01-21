@@ -18,7 +18,7 @@ This method returns an array of `Historic Event Tile` product for the given coor
 (More information on the Tile Historic Event product can be found on the [Historic Event Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-historic-event))
 
 ## Arguments:
-* **search_items:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event.
+* **search_items:** `list of tuple of int [(z, x, y)]`, coordinates to retrieve tile historic event. The coordinates used in this product can be converted using [Google Map's Coordinate Tile](https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/) tool.
 * **event_id:** `int`, the event ID to retrieve the tile for.
 * **image:** `bool`, whether to create an image for the retrieved data.
 * **output_dir:** `string`, location to output the created image (if `image` is True).
