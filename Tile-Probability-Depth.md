@@ -19,7 +19,7 @@ This method returns an array of `Probability Depth Tile` product for the given c
 (More information on the Tile Probability Depth product can be found on the [Tile Probability Depth Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/tiles-probability-depth))
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve NFIP details for. The coordinates used in this product can be converted using [Google Map's Coordinate Tile](https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/) tool.
+* **search_items:** `list of tuple of int [(z, x, y)]`, parcels to retrieve NFIP details for. The coordinates used in this product can be converted using [Google Map's Coordinate Tile](https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/) tool.
 * **year:** `int`, the year of annual risk (2020, 2035, or 2050) to retrieve the tile for.
 * **return_period:** `int`, the return period (500, 100, 20, 5, or 2 years) to retrieve the tile for.
 * **image:** `bool`, whether to create an image for the retrieved data.
