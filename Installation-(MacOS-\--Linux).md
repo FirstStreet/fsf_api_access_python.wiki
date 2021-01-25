@@ -8,27 +8,27 @@
     
 2. **[Optional]** Open a new `bash terminal` and create and activate a new virtual environment in the project directory:
     ```bash
-    python -m venv /path/to/new/virtual/environment
-   
+    mkdir project_directory
+
     cd /path/to/project
+
+    python -m venv /path/to/new/virtual/environment
    
     source venv/bin/activate
     ```
+   
+    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//mac_2.1.png)
     
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.4.1.png)
-    
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.4.2.png)
-    
-3. Use pip to install the project
+3. Use pip to install the project. For a successful install, look for `Successfully installed ... fsf-api-access-python-x.x.x...` 
     ```sh
     cd /path/to/project
    
     pip install fsf-api-access-python
     ```
     
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.5.2.png)
+    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//mac_2.2.png)
     
-    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.5.1.png)
+    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//mac_2.3.png)
     
 7. The project is now setup and can be ran through one of the two methods. See the `Products` tab for additional details on the flood data products provided by the First Street Foundation API.
     ```sh
