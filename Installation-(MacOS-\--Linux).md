@@ -4,15 +4,15 @@
 
 1. Go to the Python page (https://www.python.org/downloads/) and download, then, install Python version 3. **Make sure that the checkbox is checked for Python to be added to the PATH**
 
-    A more detailed and in-depth guide on how to install Python can be found [here](https://realpython.com/installing-python/)
+    A more detailed and in-depth guide on how to install Python for your system OS can be found [here](https://realpython.com/installing-python/)
     
-2. **[Optional]** Open a new `bash terminal`and create and activate a new virtual environment in the project directory:
-    ```sh
+2. **[Optional]** Open a new `bash terminal` and create and activate a new virtual environment in the project directory:
+    ```bash
     python -m venv /path/to/new/virtual/environment
    
     cd /path/to/project
    
-    .\venv\Scripts\activate
+    source venv/bin/activate
     ```
     
     ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//1.4.1.png)
