@@ -82,4 +82,4 @@ adaptation_summary = fs.adaptation.get_summary(search_items="sample_state.txt", 
 | fsid | str | First Street ID (FSID) is a unique identifier assigned to each location. | 392804911 |
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | adaptation | Array[int] | Any Adaptation ID(s) (unique First Street ID assigned to all adaptation projects) for project(s) where the area served for the project overlaps any area of the location. | [12345, 23456, 34567, 45678] |
-| properties | int | The number of properties covered within the location area | 79283 |
+| properties | int | For location types that are not `property`, the number of properties covered within the location area | 79283 |
