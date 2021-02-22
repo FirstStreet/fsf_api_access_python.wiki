@@ -25,8 +25,8 @@ firststreet.FirstStreet(
 #### Arguments
 * **api_key** `string`: The assigned API key to access the API.
 * **connection_limit** `int`: The max number of connections to make
-* **rate_limit** `int`: The max number of requests during the period
-* **rate_period** `int`: The period of time for the limit
+* **rate_limit** `int`: The max number of requests during the specified `rate_period`
+* **rate_period** `int`: The period of time for the limit in seconds
 * **version** `string`: The version of the API to access. Defaults to the current version.
 * **log** `bool`, Setting for whether to log info or not. Defaults to True.
 
