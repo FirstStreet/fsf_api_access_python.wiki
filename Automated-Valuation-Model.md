@@ -27,12 +27,12 @@ This method returns an array of `AVMProperty` products for the given IDs and loc
 ## Example (Command Line):
 #### Call avm.get_avmon a list of FSIDs
 ```bash
-python -m firststreet -p avm.get_avm -s 511447411;80000002 -l property
+python -m firststreet -p avm.get_avm -s 511447411;80000002
 ```
 
 #### Call avm.get_avm on a file of SearchItems
 ```bash
-python -m firststreet -p avm.get_avm -s sample_property.txt -l property
+python -m firststreet -p avm.get_avm -s sample_property.txt
 ```
 
 ## Example (Python File):
