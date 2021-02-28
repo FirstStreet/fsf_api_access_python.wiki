@@ -69,14 +69,14 @@ aal = fs.aal.get_summary(search_items=[1901, 3903, 3915], location_type="cd", cs
 aal = fs.aal.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
 # Call aal.get_summary on a file of SearchItems
-adaptation_summary = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_city.txt", location_type="city", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_zcta.txt", location_type="zcta", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_tract.txt", location_type="tract", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_county.txt", location_type="county", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
+aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
+aal = fs.aal.get_summary(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
+aal = fs.aal.get_summary(search_items="sample_city.txt", location_type="city", csv=True)
+aal = fs.aal.get_summary(search_items="sample_zcta.txt", location_type="zcta", csv=True)
+aal = fs.aal.get_summary(search_items="sample_tract.txt", location_type="tract", csv=True)
+aal = fs.aal.get_summary(search_items="sample_county.txt", location_type="county", csv=True)
+aal = fs.aal.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
+aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
 ```
 
 ## Average Annual Loss Objects
