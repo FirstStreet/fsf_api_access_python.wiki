@@ -59,14 +59,14 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call aal.get_summary on a list of FSIDs
-adaptation_summary = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[7924, 1206631], location_type="neighborhood", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
-adaptation_summary = fs.aal.get_summary(search_items=[19, 39], location_type="state", csv=True)
+aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True)
+aal = fs.aal.get_summary(search_items=[7924, 1206631], location_type="neighborhood", csv=True)
+aal = fs.aal.get_summary(search_items=[1982200, 1935265, 3958002], location_type="city", csv=True)
+aal = fs.aal.get_summary(search_items=[50156, 50158, 43935], location_type="zcta", csv=True)
+aal = fs.aal.get_summary(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
+aal = fs.aal.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
+aal = fs.aal.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
+aal = fs.aal.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
 # Call aal.get_summary on a file of SearchItems
 adaptation_summary = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
