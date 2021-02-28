@@ -13,7 +13,7 @@ avm.get_avm(
 
 The Automated Valuation Models (AVM) API provides the modeled real estate market value for the property as well as the providerId for the provider of the AVM model.
 
-This method returns an array of `AVMProperty` products for the given IDs and location_type. Optionally creates a csv file
+This method returns an array of `AVMProperty` products for the given IDs. Optionally creates a csv file
 
 (More information on the Automated Valuation Model product can be found on the [Automated Valuation Model Page on the First Street Foundation API Data Dictionary](https://docs.firststreet.dev/docs/avm))
 
