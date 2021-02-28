@@ -8,7 +8,7 @@ avm.get_provider(
 )
 ```
 
-The AVM Provider provides metadata for an AVM provider. A provider id is required to query this endpoint.
+The AVM Provider provides metadata for an AVM provider.
 
 This method returns an array of `AVMProvider` products for the given IDs. Optionally creates a csv file
 
@@ -16,7 +16,7 @@ This method returns an array of `AVMProvider` products for the given IDs. Option
 
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve automated valuation model for.
+* **search_items:** `list/file of int`, provider ID to retrieve automated valuation model provider information for.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
