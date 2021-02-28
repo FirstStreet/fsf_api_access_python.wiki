@@ -43,10 +43,10 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call avm.get_avm on a list of FSIDs
-adaptation_summary = fs.avm.get_avm(search_items=[511447411, 80000002], csv=True)
+aal = fs.avm.get_avm(search_items=[511447411, 80000002], csv=True)
 
 # Call avm.get_avm on a file of SearchItems
-adaptation_summary = fs.avm.get_avm(search_items="sample_property.txt", csv=True)
+aal = fs.avm.get_avm(search_items="sample_property.txt", csv=True)
 ```
 
 ## Automated Valuation Model Objects
