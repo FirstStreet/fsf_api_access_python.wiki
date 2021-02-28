@@ -1,7 +1,7 @@
 ## Automated Valuation Model Method
 
 ```python
-AVM.get_avm(
+avm.get_avm(
     search_items, 
     csv=False, 
     output_dir='/output',
