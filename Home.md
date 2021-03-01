@@ -54,6 +54,12 @@ More information on the First Street Foundation API can be found at the [API Doc
     * [Probability Depth](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Probability-Depth)
     * [Historic Event](https://github.com/FirstStreet/fsf_api_access_python/wiki/Tile-Historic-Event)
 
+    ### **Economic**  
+    * [Average Annual Loss](https://github.com/FirstStreet/fsf_api_access_python/wiki/Average-Annual-Loss)
+        * [Calculator](https://github.com/FirstStreet/fsf_api_access_python/wiki/AAL-Calculator)
+    * [Automated Valuation Model](https://github.com/FirstStreet/fsf_api_access_python/wiki/Automated-Valuation-Model)
+        * [Provider](https://github.com/FirstStreet/fsf_api_access_python/wiki/AVM-Provider)
+
   * **Update**
     * [Updating the Library](https://github.com/FirstStreet/fsf_api_access_python/wiki/Updating-the-Library)
     * [Changelog](https://github.com/FirstStreet/fsf_api_access_python/wiki/Changelog)
