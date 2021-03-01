@@ -49,6 +49,6 @@ provider = fs.avm.get_provider(search_items="sample_provider.txt", csv=True)
 ### AVM Provider Object
 | Key          | Type   | Description                                         | Example |
 |--------------|--------|-----------------------------------------------------|---------|
-| providerID   | int    | The canonical provider ID that provides the AVM     | 140000  |
-| providerName | string | Provides the name of the AVM provider.              | 160000  |
-| providerLogo | string | A URL representation of the providers company logo. | 180000  |
+| providerID   | int    | The canonical provider ID that provides the AVM     | 2 |
+| providerName | string | Provides the name of the AVM provider.              | First Street Foundation |
+| providerLogo | string | A URL representation of the providers company logo. |  |
