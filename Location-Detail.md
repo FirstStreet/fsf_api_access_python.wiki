@@ -95,6 +95,12 @@ location_detail = fs.location.get_detail(search_items="sample_state.txt", locati
 | elevation | int | The lowest elevation point of the building footprint (in centimeters using the NAVD88 datum) for the largest footprint on the property. If no footprint exists, the elevation at the centroid of the parcel is used. | 56 |
 | fema | string | The property's FEMA zone(s) as a [FemaSummary] including the zone ID and name. | AE |
 | geometry | Geometry | A collection of nodes as a [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) that represents geographical information for the property. | See [Geometry](https://github.com/FirstStreet/fsf_api_access_python/wiki/Geometry) |
+| floorElevation | int      | The height in centimeters associated with the floor elevation for the building.                                                                                                                                                                                                                        | 23             |
+| basement | boolean | Whether or not the property has a basement | true |
+| units    | int     | Number of units the property has           | 2    |
+| stories  | int     | Number of stories the property has         | 1    |
+| floodType      | string   | The predominant form of flooding for the property: inland fluvial, inland pluvial, coastal, or none.  For inland areas, flooding depths are provided as the maximum of pluvial and fluvial models. In coastal areas, a coupled model merges the three flooding sources into a single coastal data set. | inland pluvial |
+| residential    | boolean  | Indicates if the property is used for residential purposes.                                                                                                                                                                                                                                            | true           |
 
 ### LocationDetailNeighborhood Object
 | Key | Type | Description | Example |
