@@ -1,4 +1,4 @@
-1. Open a new `powershell console` / `bash terminal`, navigate to the project, and run the upgrade command:
+1. (WINDOWS) Open a new `powershell console`, navigate to the project, and run the upgrade command:
 
     ```shell script
     cd /path/to/project
@@ -10,13 +10,19 @@
 
     ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//6.1.2.png)
 
-3. The project should now be updated to the newest version. To check if the version is the most up to date version, run:
+2. (MacOS / Linux) Open a new `bash terminal`, navigate to the project, and run the upgrade command:
 
     ```shell script
     cd /path/to/project
    
-    .\venv\Scripts\activate
+    source venv/bin/activate
    
+    pip install --upgrade fsf_api_access_python
+    ```
+
+3. The project should now be updated to the newest version. To check if the version is the most up to date version, run:
+
+    ```shell script   
     pip list
     ````
 
