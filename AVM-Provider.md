@@ -21,7 +21,7 @@ This method returns an array of `AVMProvider` products for the given IDs. Option
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
 ## Example (Command Line):
-#### Call avm.get_avmon a list of FSIDs
+#### Call avm.get_avm on a list of FSIDs
 ```bash
 python -m firststreet -p avm.get_provider -s 2
 ```
