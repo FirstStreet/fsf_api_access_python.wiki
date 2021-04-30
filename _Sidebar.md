@@ -51,7 +51,7 @@
         * [Calculator](https://github.com/FirstStreet/fsf_api_access_python/wiki/AAL-Calculator)
     * [Automated Valuation Model](https://github.com/FirstStreet/fsf_api_access_python/wiki/Automated-Valuation-Model)
         * [Provider](https://github.com/FirstStreet/fsf_api_access_python/wiki/AVM-Provider)
-    * [Property NFIP](https://github.com/FirstStreet/fsf_api_access_python/wiki/Property_NFIP)
+    * [Property NFIP](https://github.com/FirstStreet/fsf_api_access_python/wiki/Property-NFIP)
 
   * **Update**
     * [Updating the Library](https://github.com/FirstStreet/fsf_api_access_python/wiki/Updating-the-Library)
