@@ -1,23 +1,23 @@
 ### Windows
 1. (**Windows**) Open a new `powershell console`, navigate to the project, and run the upgrade command:
 
-```shell script
-cd /path/to/project
+    ```shell script
+    cd /path/to/project
    
-.\venv\Scripts\activate
+    .\venv\Scripts\activate
    
-pip install --upgrade fsf_api_access_python
-```
+    pip install --upgrade fsf_api_access_python
+    ```
 
-![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//6.1.2.png)
+    ![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//6.1.2.png)
 
 2. The project should now be updated to the newest version. To check if the version is the most up to date version, run:
 
-```shell script   
-pip list
-````
+    ```shell script   
+    pip list
+    ````
 
-And verify that the version beside `fsf_api_access_python` is the same as the one posted at https://pypi.org/project/fsf-api-access-python/
+    And verify that the version beside `fsf_api_access_python` is the same as the one posted at https://pypi.org/project/fsf-api-access-python/
 
 ***
 
