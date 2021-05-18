@@ -122,7 +122,7 @@ aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state",
 | year         | int                     | The year (2020 or 2050) the loss was calculated for.                                                                                                          | 2020      |
 | totalLoss    | Dict  | See below | See below |
 | count        | Dict  | See below | See below |
-| floodFactors_gr2 | array                   | The Flood Factor (2, 3, 4, 5, 6, 7, 8, 9, or 10) that the count or average were calculated for. Note Flood Factors of 1 have $0 in loss associated with them. | 2         |
+| floodFactor | array                   | The Flood Factor (1, 2, 3, 4, 5, 6, 7, 8, 9, or 10) that the count or average were calculated for. Note Flood Factors of 1 have $0 in loss associated with them. | 2         |
 
 ### Total Loss Dictionary
 | Key  | Type | Description                                                                                                                                                           | Example |
