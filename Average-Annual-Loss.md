@@ -87,7 +87,7 @@ aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state",
 | valid_id | bool | Whether the input FSID returned valid data from the server. | True |
 | error | str | Error response from call. | FSID does not exist for requested location type. |
 | annual_loss | Array[Dict]  | For residential properties, it provides the annual loss in US dollars due to flood risk as a [YearSummary] for the property by in 5 year increments from 2020 to 2050. The low, mid, high loss is returned as [YearData] within the associated year. Property level queries can also append their own AVM, depth or building detail parameters to the query to receive the loss for those specific parameters.                                                 | See below   |
-| depth_loss  | Array[Dict] | Provides the loss in US dollars due to flood risk as a [DepthSummary] for the property by depth. The dollar loss is returned with the associated depth. 1cm, 15cm, or 30cm are returned automatically if no specific depth is appended to the query.  Losses are determined by using the USACE depth damage functions for Riverine and Surge flooding and a conservative depth damage function of Precipitation flooding developed by First Street Foundation. | See below |
+| depth_loss  | Array[Dict] | Provides the loss in US dollars due to flood risk as a [DepthSummary] for the property by depth. The dollar loss is returned with the associated depth. 3cm, 15cm, or 31cm are returned automatically if no specific depth is appended to the query.  Losses are determined by using the USACE depth damage functions for Riverine and Surge flooding and a conservative depth damage function of Precipitation flooding developed by First Street Foundation. | See below |
 
 ### Annual Loss Dictionary
 | Key  | Type                 | Description                                                                                | Example   |
@@ -120,8 +120,8 @@ aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state",
 | Key          | Type                    | Description                                                                                                                                                   | Example   |
 |--------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | year         | int                     | The year (2020 or 2050) the loss was calculated for.                                                                                                          | 2020      |
-| totalLoss    | object [TotalAreaLoss]  | TotalAreaLoss object                                                                                                                                          | See below |
-| count        | object [TotalAreaCount] | TotalAreaCount object                                                                                                                                         | See below |
+| totalLoss    | Dict  | See below | See below |
+| count        | Dict  | See below | See below |
 | floodFactors_gr2 | array                   | The Flood Factor (2, 3, 4, 5, 6, 7, 8, 9, or 10) that the count or average were calculated for. Note Flood Factors of 1 have $0 in loss associated with them. | 2         |
 
 ### Total Loss Dictionary
