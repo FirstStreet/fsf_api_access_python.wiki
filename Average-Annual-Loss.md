@@ -108,6 +108,10 @@ aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state",
 | depth | int  | The depth in centimeters (3cm, 15cm, or 31cm are returned automatically if no specific depth is appended to the query) that the dollar loss was calculated for.                                                                                                                                                        | 3       |
 | damage  | int  | The loss in US dollars due to modeled flooding for the location for the associated depth. Losses are determined by using the USACE depth damage functions for riverine and surge flooding. Damage due to precipitation flooding is given by a conservative depth damage function developed by First Street Foundation. | 875     |
 
+
+***
+
+
 ### AALSummaryOther
 | Key | Type | Description | Example |
 |-|-|-|-|
