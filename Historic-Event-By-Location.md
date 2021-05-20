@@ -32,6 +32,12 @@ python -m firststreet -p historic.get_events_by_location -s 1901;3903;3915 -l cd
 python -m firststreet -p historic.get_events_by_location -s 19;39 -l state
 ```
 
+#### Call historic.get_events_by_location on a lat/lng or address
+```bash
+python -m firststreet -p historic.get_events_by_location -s 37.16314,-76.55782;38.50303,-106.72863 -l state
+python -m firststreet -p historic.get_events_by_location -s "New York";"Ohio" -l state
+```
+
 #### Call historic.get_events_by_location on a file of SearchItems
 ```bash
 python -m firststreet -p historic.get_events_by_location  -s sample_property.txt -l property
@@ -60,6 +66,10 @@ historic_events_by_location = fs.historic.get_events_by_location(search_items=[1
 historic_events_by_location = fs.historic.get_events_by_location(search_items=[19163, 19047, 39027], location_type="county", csv=True)
 historic_events_by_location = fs.historic.get_events_by_location(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
 historic_events_by_location = fs.historic.get_events_by_location(search_items=[19, 39], location_type="state", csv=True)
+
+# Call historic.get_events_by_location on a lat/lng or address
+historic_events_by_location = fs.historic.get_events_by_location(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+historic_events_by_location = fs.historic.get_events_by_location(search_items=["New York, New York"], location_type="city", csv=True)
 
 # Call historic.get_events_by_location on a file of SearchItems
 historic_events_by_location = fs.historic.get_events_by_location(search_items="sample_property.txt", location_type="property", csv=True)
