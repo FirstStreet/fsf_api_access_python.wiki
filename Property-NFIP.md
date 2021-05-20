@@ -28,6 +28,12 @@ This method returns an array of `NFIPPremium` products for the given location it
 python -m firststreet -p economic.get_property_nfip -s 511447411;80000002
 ```
 
+#### Call economic.get_property_nfip on a lat/lng or address
+```bash
+python -m firststreet -p economic.get_property_nfip -s 37.16314,-76.55782;38.50303,-106.72863
+python -m firststreet -p economic.get_property_nfip -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York"
+```
+
 #### Call economic.get_property_nfip on a file of SearchItems
 ```bash
 python -m firststreet -p economic.get_property_nfip -s sample_property.txt
@@ -41,10 +47,14 @@ import firststreet
 fs = firststreet.FirstStreet("api-key")
 
 # Call economic.get_property_nfip on a list of FSIDs
-avm = fs.economic.get_property_nfip(search_items=[511447411, 80000002], csv=True)
+nfip = fs.economic.get_property_nfip(search_items=[511447411, 80000002], csv=True)
+
+# Call economic.get_property_nfip on a lat/lng or address
+nfip = fs.economic.get_property_nfip (search_items=[(37.16314,-76.55782)], csv=True)
+nfip = fs.economic.get_property_nfip (search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call economic.get_property_nfip on a file of SearchItems
-avm = fs.economic.get_property_nfip(search_items="sample_property.txt", csv=True)
+nfip = fs.economic.get_property_nfip(search_items="sample_property.txt", csv=True)
 ```
 
 ## Property NFIP Objects
