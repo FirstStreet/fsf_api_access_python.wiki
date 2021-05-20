@@ -35,6 +35,12 @@ python -m firststreet -p adaptation.get_summary -s 1901;3903;3915 -l cd
 python -m firststreet -p adaptation.get_summary -s 19;39 -l state
 ```
 
+#### Call adaptation.get_summary on a lat/lng or address
+```bash
+python -m firststreet -p adaptation.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l state
+python -m firststreet -p adaptation.get_summary -s "New York";"Ohio" -l state
+```
+
 #### Call adaptation.get_summary on a file of SearchItems
 ```bash
 python -m firststreet -p adaptation.get_summary -s sample_property.txt -l property
@@ -63,6 +69,10 @@ adaptation_summary = fs.adaptation.get_summary(search_items=[19153004900, 390610
 adaptation_summary = fs.adaptation.get_summary(search_items=[19163, 19047, 39027], location_type="county", csv=True)
 adaptation_summary = fs.adaptation.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
 adaptation_summary = fs.adaptation.get_summary(search_items=[19, 39], location_type="state", csv=True)
+
+# Call adaptation.get_summary on a lat/lng or address
+adaptation_summary = fs.adaptation.get_summary(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+adaptation_summary = fs.adaptation.get_summary(search_items=["New York, New York"], location_type="city", csv=True)
 
 # Call adaptation.get_summary on a file of SearchItems
 adaptation_summary = fs.adaptation.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
