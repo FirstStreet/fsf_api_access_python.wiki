@@ -34,6 +34,12 @@ python -m firststreet -p historic.get_summary -s 1901;3903;3915 -l cd
 python -m firststreet -p historic.get_summary -s 19;39 -l state
 ```
 
+#### Call historic.get_summary on a lat/lng or address
+```bash
+python -m firststreet -p historic.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l property
+python -m firststreet -p historic.get_summary -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+```
+
 #### Call historic.get_summary on a file of SearchItems
 ```bash
 python -m firststreet -p historic.get_summary -s sample_property.txt -l property
@@ -62,6 +68,10 @@ historic_summary = fs.historic.get_summary(search_items=[19153004900, 3915353170
 historic_summary = fs.historic.get_summary(search_items=[19163, 39027], location_type="county", csv=True)
 historic_summary = fs.historic.get_summary(search_items=[1901, 3915], location_type="cd", csv=True)
 historic_summary = fs.historic.get_summary(search_items=[19, 39], location_type="state", csv=True)
+
+# Call location.get_summary on a lat/lng or address
+historic_summary = fs.historic.get_summary(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+historic_summary = fs.historic.get_summary(search_items=["New York, New York"], location_type="state", csv=True)
 
 # Call historic.get_summary on a file of SearchItems
 historic_summary = fs.historic.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
