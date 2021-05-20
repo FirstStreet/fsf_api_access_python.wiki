@@ -69,7 +69,7 @@ probability_count = fs.probability.get_count(search_items=[19, 39], location_typ
 
 # Call probability_count on a lat/lng or address
 probability_count = fs.probability.get_count(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
-probability_count = fs.probability.get_count(search_items=["New York, New York"], location_type="state", csv=True)
+probability_count = fs.probability.get_count(search_items=["New York"], location_type="state", csv=True)
 
 # Call probability.get_count on a file of SearchItems
 probability_count = fs.probability.get_count(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
