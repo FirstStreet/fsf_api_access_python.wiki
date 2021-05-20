@@ -23,10 +23,8 @@ export FSF_API_KEY=your personal API key
 ```sh
 cd /path/to/project
 
-python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_name> -l <lookup_type>
+python -m firststreet -p <product>.<product_subtype> -s <search_item>
 ```
-
-![Screenshot](https://raw.githubusercontent.com/FirstStreet/fsf_api_access_python/master/doc/images//3.2.1.png)
     
 ### Command Line Argument Details:
 
@@ -67,6 +65,8 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
     **NOTE** The search_item list must be separated with a semicolon (;) instead of a comma
 
     Example: ```-s 541114211;541229206```
+    Example: ```-s "247 Water Street, New York, New York";"485 Lexington Avenue New York, New York"```
+    Example: ```-s 40.754,-73.977;40.75682,-73.98037```
     
 - `[-l/--location_type LOCATION_TYPE]`: [OPTIONAL] The lookup location type (property, neighborhood, city, zcta, tract, county, cd, state)
 
@@ -82,4 +82,7 @@ python -m firststreet -p <product>.<product_subtype> -i <search_item> -f <file_n
     
 - `[-eid/--event_id EVENT_ID]`: [OPTIONAL] The event id to use for the `Historic Event Tile` product
 
+    Example: ```-eid 3```
+
+- `[-e/--extra_param EXTRA_PARAM]`: [OPTIONAL] Extra parameters used for specific products. Ex: To adjust the AAL calculations in `aal.get_summary`
     Example: ```-eid 3```
