@@ -94,7 +94,6 @@ aal = fs.aal.get_summary(search_items="sample_county.txt", location_type="county
 aal = fs.aal.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
 aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
 
-
 # Adjust the AAL calculations by providing the adjustments to the `extra_param` argument. Note: This is a WIP, and arguments provided are applied to every item in the file of `search_item`.
 aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True, extra_param={"depths": [1, 2, 3]})
 aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True, extra_param={"avm": 1000000})
