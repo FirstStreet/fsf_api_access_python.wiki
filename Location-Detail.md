@@ -71,8 +71,8 @@ location_detail = fs.location.get_detail(search_items=[3903, 3915], location_typ
 location_detail = fs.location.get_detail(search_items=[19, 39], location_type="state", csv=True)
 
 #### Call location.get_detail on a lat/lng or address
-location_summary = fs.location.get_detail(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
-location_summary = fs.location.get_detail(search_items=["New York, New York"], location_type="state", csv=True)
+location_detail = fs.location.get_detail(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+location_detail = fs.location.get_detail(search_items=["New York, New York"], location_type="state", csv=True)
 
 # Call location.get_detail on a file of SearchItems
 location_detail = fs.location.get_detail(search_items="sample_property.txt", location_type="property", csv=True)
