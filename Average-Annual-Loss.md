@@ -30,6 +30,8 @@ This method returns an array of `AALSummaryProperty` or `AALSummaryOther` produc
 #### Call aal.get_summaryon a list of FSIDs
 ```bash
 python -m firststreet -p aal.get_summary -s 511447411;80000002 -l property
+python -m firststreet -p aal.get_summary -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+python -m firststreet -p aal.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l property
 python -m firststreet -p aal.get_summary -s 7924;1206631 -l neighborhood
 python -m firststreet -p aal.get_summary -s 1982200;1935265;3958002 -l city
 python -m firststreet -p aal.get_summary -s 50156;50158;43935 -l zcta
@@ -49,6 +51,9 @@ python -m firststreet -p aal.get_summary -s sample_tract.txt -l tract
 python -m firststreet -p aal.get_summary -s sample_county.txt -l county
 python -m firststreet -p aal.get_summary -s sample_cd.txt -l cd
 python -m firststreet -p aal.get_summary -s sample_state.txt -l state
+
+python -m firststreet -p aal.get_summary -s sample_property.txt -l property
+
 ```
 
 ## Example (Python File):
@@ -68,6 +73,12 @@ aal = fs.aal.get_summary(search_items=[19163, 19047, 39027], location_type="coun
 aal = fs.aal.get_summary(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
 aal = fs.aal.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
+# Adjust the AAL calculations by providing the adjustments to the `extra_param` argument. Note: This is a WIP, and arguments provided are applied to every `search_item` at the moment.
+aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True, extra_param={"depths": [1, 2, 3]})
+aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True, extra_param={"avm": 1000000})
+aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True, extra_param={"basement": False, "avm": 1000000})
+
+
 # Call aal.get_summary on a file of SearchItems
 aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
 aal = fs.aal.get_summary(search_items="sample_neighborhood.txt", location_type="neighborhood", csv=True)
@@ -77,6 +88,12 @@ aal = fs.aal.get_summary(search_items="sample_tract.txt", location_type="tract",
 aal = fs.aal.get_summary(search_items="sample_county.txt", location_type="county", csv=True)
 aal = fs.aal.get_summary(search_items="sample_cd.txt", location_type="cd", csv=True)
 aal = fs.aal.get_summary(search_items="sample_state.txt", location_type="state", csv=True)
+
+
+# Adjust the AAL calculations by providing the adjustments to the `extra_param` argument. Note: This is a WIP, and arguments provided are applied to every item in the file of `search_item`.
+aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True, extra_param={"depths": [1, 2, 3]})
+aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True, extra_param={"avm": 1000000})
+aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True, extra_param={"basement": False, "avm": 1000000})
 ```
 
 ## Average Annual Loss Objects
