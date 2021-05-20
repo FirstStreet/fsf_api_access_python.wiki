@@ -71,7 +71,7 @@ location_summary = fs.location.get_summary(search_items=[3903, 3915], location_t
 location_summary = fs.location.get_summary(search_items=[19, 39], location_type="state", csv=True)
 
 #### Call location.get_summary on a lat/lng or address
-location_summary = fs.location.get_summary(search_items=[37.16314,-76.55782"], location_type="county", csv=True)
+location_summary = fs.location.get_summary(search_items=[37.16314,-76.55782], location_type="county", csv=True)
 location_summary = fs.location.get_summary(search_items=["New York, New York"], location_type="state", csv=True)
 
 # Call location.get_summary on a file of SearchItems
