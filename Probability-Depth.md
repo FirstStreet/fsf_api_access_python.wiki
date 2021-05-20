@@ -52,7 +52,7 @@ probability_depth = fs.probability.get_depth(search_items=[190836953, 193139123]
 
 # Call location.get_summary on a lat/lng or address
 probability_depth = fs.probability.get_depth(search_items=[(37.16314,-76.55782)], csv=True)
-probability_depth = fs.probability.get_depth(search_items=["New York, New York"], csv=True)
+probability_depth = fs.probability.get_depth(search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call probability.get_depth on a file of SearchItems
 probability_depth = fs.probability.get_depth(search_items="sample.txt", csv=True)
