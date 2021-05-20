@@ -36,8 +36,8 @@ python -m firststreet -p historic.get_summary -s 19;39 -l state
 
 #### Call historic.get_summary on a lat/lng or address
 ```bash
-python -m firststreet -p historic.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l property
-python -m firststreet -p historic.get_summary -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+python -m firststreet -p historic.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l state
+python -m firststreet -p historic.get_summary -s "New York";"Ohio" -l state
 ```
 
 #### Call historic.get_summary on a file of SearchItems
