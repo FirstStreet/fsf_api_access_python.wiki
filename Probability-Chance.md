@@ -49,7 +49,7 @@ probability_chance = fs.probability.get_chance(search_items=[190836953, 19313912
 
 # Call probability.get_chance on a lat/lng or address
 location_summary = fs.probability.get_chance(search_items=[(37.16314,-76.55782)], csv=True)
-location_summary = fs.probability.get_chance(search_items=["New York, New York"], csv=True)
+location_summary = fs.probability.get_chance(search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call probability.get_chance on a file of SearchItems
 probability_chance = fs.probability.get_chance(search_items="sample_property.txt", csv=True)
