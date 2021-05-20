@@ -29,6 +29,12 @@ This method returns an array of `ProbabilityDepth` product for the given **prope
 python -m firststreet -p probability.get_depth -s 190836953;193139123
 ```
 
+#### Call probability.get_depth on a lat/lng or address
+```bash
+python -m firststreet -p probability.get_depth -s 37.16314,-76.55782;38.50303,-106.72863 -l property
+python -m firststreet -p probability.get_depth -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+```
+
 #### Call probability.get_depth on a file of SearchItems
 ```bash
 python -m firststreet -p probability.get_depth -s sample_property.txt
@@ -43,6 +49,10 @@ fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_depth on a list with 2 property FSIDs
 probability_depth = fs.probability.get_depth(search_items=[190836953, 193139123])
+
+#### Call location.get_summary on a lat/lng or address
+probability_depth = fs.probability.get_depth(search_items=[(37.16314,-76.55782)], csv=True)
+probability_depth = fs.probability.get_depth(search_items=["New York, New York"], csv=True)
 
 # Call probability.get_depth on a file of SearchItems
 probability_depth = fs.probability.get_depth(search_items="sample.txt", csv=True)
