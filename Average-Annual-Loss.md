@@ -41,6 +41,12 @@ python -m firststreet -p aal.get_summary -s 1901;3903;3915 -l cd
 python -m firststreet -p aal.get_summary -s 19;39 -l state
 ```
 
+#### Call aal.get_summary on a lat/lng or address
+```bash
+python -m firststreet -p aal.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l county
+python -m firststreet -p aal.get_summary -s "New York";"Ohio" -l state
+```
+
 #### Call aal.get_summary on a file of SearchItems
 ```bash
 python -m firststreet -p aal.get_summary -s sample_property.txt -l property
@@ -51,8 +57,6 @@ python -m firststreet -p aal.get_summary -s sample_tract.txt -l tract
 python -m firststreet -p aal.get_summary -s sample_county.txt -l county
 python -m firststreet -p aal.get_summary -s sample_cd.txt -l cd
 python -m firststreet -p aal.get_summary -s sample_state.txt -l state
-
-python -m firststreet -p aal.get_summary -s sample_property.txt -l property
 
 ```
 
@@ -78,6 +82,9 @@ aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="prop
 aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True, extra_param={"avm": 1000000})
 aal = fs.aal.get_summary(search_items=[511447411, 80000002], location_type="property", csv=True, extra_param={"basement": False, "avm": 1000000})
 
+# Call location.get_summary on a lat/lng or address
+aal = fs.aal.get_summary(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+aal = fs.aal.get_summary(search_items=["New York, New York"], location_type="city", csv=True)
 
 # Call aal.get_summary on a file of SearchItems
 aal = fs.aal.get_summary(search_items="sample_property.txt", location_type="property", csv=True)
