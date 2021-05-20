@@ -32,6 +32,12 @@ python -m firststreet -p adaptation.get_detail_by_location -s 1901;3903;3915 -l 
 python -m firststreet -p adaptation.get_detail_by_location -s 19;39 -l state
 ```
 
+#### Call location.get_summary on a lat/lng or address
+```bash
+python -m firststreet -p adaptation.get_detail_by_location -s 40.72691,-73.98508;38.50303,-106.72863 -l state
+python -m firststreet -p adaptation.get_detail_by_location -s "New York";"Ohio" -l state
+```
+
 #### Call adaptation.get_detail_by_location on a file of SearchItems
 ```bash
 python -m firststreet -p adaptation.get_detail_by_location -s sample_property.txt -l property
@@ -60,6 +66,10 @@ adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_item
 adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items=[19163, 19047, 39027], location_type="county", csv=True)
 adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items=[1901, 3903, 3915], location_type="cd", csv=True)
 adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items=[19, 39], location_type="state", csv=True)
+
+# Call adaptation.get_detail_by_location on a lat/lng or address
+adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items=["New York, New York"], location_type="city", csv=True)
 
 # Call adaptation.get_detail_by_location on a file of SearchItems
 adaptation_detail_by_location = fs.adaptation.get_detail_by_location(search_items="sample_property.txt", location_type="property", csv=True)
