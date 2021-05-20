@@ -35,7 +35,7 @@ python -m firststreet -p location.get_detail -s 3903;3915 -l cd
 python -m firststreet -p location.get_detail -s 19;39 -l state
 ```
 
-#### Call location.get_summary on a lat/lng or address
+#### Call location.get_detail on a lat/lng or address
 ```bash
 python -m firststreet -p location.get_detail -s 37.16314,-76.55782;38.50303,-106.72863 -l property
 python -m firststreet -p location.get_detail -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
@@ -70,7 +70,7 @@ location_detail = fs.location.get_detail(search_items=[19047, 39027], location_t
 location_detail = fs.location.get_detail(search_items=[3903, 3915], location_type="cd", csv=True)
 location_detail = fs.location.get_detail(search_items=[19, 39], location_type="state", csv=True)
 
-#### Call location.get_summary on a lat/lng or address
+#### Call location.get_detail on a lat/lng or address
 location_summary = fs.location.get_detail(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
 location_summary = fs.location.get_detail(search_items=["New York, New York"], location_type="state", csv=True)
 
