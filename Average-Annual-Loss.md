@@ -30,8 +30,6 @@ This method returns an array of `AALSummaryProperty` or `AALSummaryOther` produc
 #### Call aal.get_summaryon a list of FSIDs
 ```bash
 python -m firststreet -p aal.get_summary -s 511447411;80000002 -l property
-python -m firststreet -p aal.get_summary -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
-python -m firststreet -p aal.get_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l property
 python -m firststreet -p aal.get_summary -s 7924;1206631 -l neighborhood
 python -m firststreet -p aal.get_summary -s 1982200;1935265;3958002 -l city
 python -m firststreet -p aal.get_summary -s 50156;50158;43935 -l zcta
