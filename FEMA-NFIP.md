@@ -30,6 +30,12 @@ python -m firststreet -p fema.get_nfip -s 19163;19047;39027 -l county
 python -m firststreet -p fema.get_nfip -s 19;39 -l state
 ```
 
+#### Call fema.get_nfip on a lat/lng or address
+```bash
+python -m firststreet -p fema.get_nfip -s 37.16314,-76.55782;38.50303,-106.72863 -l zcta
+python -m firststreet -p fema.get_nfip -s "New York";"Ohio" -l state
+```
+
 #### Call fema.get_nfip on a file of SearchItems
 ```bash
 python -m firststreet -p fema.get_nfip -s sample_zcta.txt -l zcta
@@ -54,6 +60,10 @@ fema_nfip = fs.fema.get_nfip(search_items=[50156, 50158, 43935], location_type="
 fema_nfip = fs.fema.get_nfip(search_items=[19153004900, 39061007100, 39153531702], location_type="tract", csv=True)
 fema_nfip = fs.fema.get_nfip(search_items=[19163, 19047, 39027], location_type="county", csv=True)
 fema_nfip = fs.fema.get_nfip(search_items=[19, 39], location_type="state", csv=True)
+
+# Call fema.get_nfip on a lat/lng or address
+fema_nfip = fs.fema.get_nfip(search_items=[(37.16314,-76.55782)], location_type="county", csv=True)
+fema_nfip = fs.fema.get_nfip(search_items=["New York"], location_type="state", csv=True)
 
 # Call fema.get_nfip on a file of SearchItems
 fema_nfip = fs.fema.get_nfip(search_items="sample_zcta.txt", location_type="zcta", csv=True)
