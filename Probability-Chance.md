@@ -28,8 +28,8 @@ python -m firststreet -p probability.get_chance -s 190836953;392804911
 
 #### Call probability.get_chance on a lat/lng or address
 ```bash
-python -m firststreet -p probability.get_chance -s 37.16314,-76.55782;38.50303,-106.72863 -l property
-python -m firststreet -p probability.get_chance -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+python -m firststreet -p probability.get_chance -s 37.16314,-76.55782;38.50303,-106.72863
+python -m firststreet -p probability.get_chance -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York"
 ```
 
 #### Call probability.get_chance on a file of SearchItems
