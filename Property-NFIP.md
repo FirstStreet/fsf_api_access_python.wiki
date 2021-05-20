@@ -8,7 +8,7 @@ nfip.get_property_nfip(
 )
 ```
 
-**NOTE**: Only properties can be submitted to the Property NFIP Method
+**NOTE**: Only **properties** can be submitted to the Property NFIP Method
 
 The National Flood Insurance Program (NFIP) premiums are the cost of flood insurance for coverage of the building and the contents in the building based on the current NFIP insurance rate tables. There are two hypothetical insurance premiums for coverage of the structure and contents at $250k/$125k and $125k/$50k.
 
@@ -18,7 +18,7 @@ This method returns an array of `NFIPPremium` products for the given location it
 
 
 ## Arguments:
-* **search_items:** `list/file of SearchItems`, parcels to retrieve property NFIP premiums for.
+* **search_items:** `list/file of SearchItems`, parcels to retrieve property NFIP premiums for. Must be a property parcel.
 * **csv:** `bool`, whether to create a CSV for the retrieved data.
 * **output_dir:** `string`, location to output the created CSV (if `csv` is True).
 
