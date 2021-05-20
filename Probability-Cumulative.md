@@ -25,6 +25,12 @@ This method returns an array of `ProbabilityCumulative` product for the given **
 python -m firststreet -p probability.get_cumulative -s 190836953;392804911
 ```
 
+#### Call probability.get_cumulative on a lat/lng or address
+```bash
+python -m firststreet -p probability.get_cumulative -s 37.16314,-76.55782;38.50303,-106.72863
+python -m firststreet -p probability.get_cumulative -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York"
+```
+
 #### Call probability.get_cumulative on a file of SearchItems
 ```bash
 python -m firststreet -p probability.get_cumulative -s sample_property.txt
@@ -39,6 +45,10 @@ fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_cumulative on a list with 2 property FSIDs
 probability_cumulative = fs.probability.get_cumulative(search_items=[190836953, 193139123])
+
+# Call probability.get_cumulative on a lat/lng or address
+probability_cumulative = fs.probability.get_cumulative(search_items=[(37.16314,-76.55782)], csv=True)
+probability_cumulative = fs.probability.get_cumulative(search_items=["New York, New York"], csv=True)
 
 # Call probability.get_cumulative on a file of SearchItems
 probability_cumulative = fs.probability.get_cumulative(search_items="sample_property.txt", csv=True)
