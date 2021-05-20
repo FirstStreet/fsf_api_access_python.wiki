@@ -26,6 +26,12 @@ This method returns an array of `ProbabilityChance` product for the given **prop
 python -m firststreet -p probability.get_chance -s 190836953;392804911
 ```
 
+#### Call probability.get_chance on a lat/lng or address
+```bash
+python -m firststreet -p probability.get_chance -s 37.16314,-76.55782;38.50303,-106.72863 -l property
+python -m firststreet -p probability.get_chance -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+```
+
 #### Call probability.get_chance on a file of SearchItems
 ```bash
 python -m firststreet -p probability.get_chance -s sample_property.txt
@@ -40,6 +46,10 @@ fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_chance on a list with 2 property FSIDs
 probability_chance = fs.probability.get_chance(search_items=[190836953, 193139123])
+
+# Call probability.get_chance on a lat/lng or address
+location_summary = fs.probability.get_chance(search_items=[(37.16314,-76.55782)], csv=True)
+location_summary = fs.probability.get_chance(search_items=["New York, New York"], csv=True)
 
 # Call probability.get_chance on a file of SearchItems
 probability_chance = fs.probability.get_chance(search_items="sample_property.txt", csv=True)
