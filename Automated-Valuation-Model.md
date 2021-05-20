@@ -30,6 +30,12 @@ This method returns an array of `AVMProperty` products for the given IDs. Option
 python -m firststreet -p avm.get_avm -s 511447411;80000002
 ```
 
+#### Call location.get_summary on a lat/lng or address
+```bash
+python -m firststreet -p avm.get_avm -s 37.16314,-76.55782;38.50303,-106.72863
+python -m firststreet -p avm.get_avm -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York"
+```
+
 #### Call avm.get_avm on a file of SearchItems
 ```bash
 python -m firststreet -p avm.get_avm -s sample_property.txt
@@ -44,6 +50,10 @@ fs = firststreet.FirstStreet("api-key")
 
 # Call avm.get_avm on a list of FSIDs
 avm = fs.avm.get_avm(search_items=[511447411, 80000002], csv=True)
+
+# Call avm.get_avm on a lat/lng or address
+avm = fs.avm.get_avm(search_items=[(37.16314,-76.55782)], csv=True)
+avm = fs.avm.get_avm(search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call avm.get_avm on a file of SearchItems
 avm = fs.avm.get_avm(search_items="sample_property.txt", csv=True)
