@@ -48,7 +48,7 @@ probability_cumulative = fs.probability.get_cumulative(search_items=[190836953, 
 
 # Call probability.get_cumulative on a lat/lng or address
 probability_cumulative = fs.probability.get_cumulative(search_items=[(37.16314,-76.55782)], csv=True)
-probability_cumulative = fs.probability.get_cumulative(search_items=["New York, New York"], csv=True)
+probability_cumulative = fs.probability.get_cumulative(search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call probability.get_cumulative on a file of SearchItems
 probability_cumulative = fs.probability.get_cumulative(search_items="sample_property.txt", csv=True)
