@@ -27,7 +27,7 @@ python -m firststreet -p historic.get_event -s 10;12
 
 #### Call historic.get_event on a file of SearchItems
 ```bash
-python -m firststreet -p historic.get_event -s sample_property.txt
+python -m firststreet -p historic.get_event -s sample_event_ids.txt
 ```
 
 ## Example (Python File):
@@ -37,11 +37,11 @@ python -m firststreet -p historic.get_event -s sample_property.txt
 import firststreet
 fs = firststreet.FirstStreet("api-key")
 
-# Call historic.get_event on a list with 2 property FSIDs
+# Call historic.get_event on a list with 2 event FSIDs
 historic_event = fs.historic.get_event([10, 12], csv=True)
 
 # Call historic.get_event on a file of SearchItems
-historic_event = fs.historic.get_event("sample_property.txt", csv=True)
+historic_event = fs.historic.get_event("sample_event_ids.txt", csv=True)
 ```
 
 ## Historic Event Objects
