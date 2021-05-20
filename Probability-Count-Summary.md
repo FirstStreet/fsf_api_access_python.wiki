@@ -23,6 +23,12 @@ Returns an array of `ProbabilityCountSummary` product for the given **property**
 python -m firststreet -p probability.get_count_summary -s 190836953;392804911
 ```
 
+#### Call probability.get_count_summary on a lat/lng or address
+```bash
+python -m firststreet -p probability.get_count_summary -s 37.16314,-76.55782;38.50303,-106.72863 -l property
+python -m firststreet -p probability.get_count_summary -s "247 Water Street, New York, New York";"135 East 46th Street New York, New York" -l property
+```
+
 #### Call probability.get_count_summary on a file of SearchItems
 ```bash
 python -m firststreet -p probability.get_count_summary -s sample_property.txt
@@ -37,6 +43,10 @@ fs = firststreet.FirstStreet("api-key")
 
 # Call probability.get_count_summary on a list with 2 property FSIDs
 probability_count_summary = fs.probability.get_count_summary(search_items=[190836953, 193139123])
+
+# Call probability.get_count_summary on a lat/lng or address
+probability_count_summary = fs.probability.get_count_summary(search_items=[(37.16314,-76.55782)], csv=True)
+probability_count_summary = fs.probability.get_count_summary(search_items=["247 Water Street, New York, New York"], csv=True)
 
 # Call probability.get_count_summary on a file of SearchItems
 probability_count_summary = fs.probability.get_count_summary(search_items="sample_property.txt", csv=True)
